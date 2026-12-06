@@ -1,0 +1,156 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<tv generator-info-name="amwaj-epg-names">
+  <channel id="beINSports1.qa@MENA">
+    <display-name>Bein Sport 1 (G) 4k</display-name>
+  </channel>
+  <channel id="beINSports2.qa@MENA">
+    <display-name>Bein Sport 2 (G) 4k</display-name>
+  </channel>
+  <channel id="beINSports3.qa@MENA">
+    <display-name>Bein Sport 3 (G) 4k</display-name>
+  </channel>
+  <channel id="beINSports4.qa@MENA">
+    <display-name>Bein Sport 4 (G) 4k</display-name>
+  </channel>
+  <channel id="beINSports5.qa@MENA">
+    <display-name>Bein Sport 5 (G) 4k</display-name>
+  </channel>
+  <channel id="beINSports6.qa@MENA">
+    <display-name>Bein Sport 6 (G) 4k</display-name>
+  </channel>
+  <channel id="beINSports7.qa@MENA">
+    <display-name>Bein Sport 7 (G) 4k</display-name>
+  </channel>
+  <channel id="beINSports8.qa@MENA">
+    <display-name>Bein Sport 8 (G) 4k</display-name>
+  </channel>
+  <channel id="5C08D9D3-C713-4F1F-947E-87C761428B9B">
+    <display-name>Bein Sport 9 (G) 4k</display-name>
+  </channel>
+  <channel id="CBC.eg@SD">
+    <display-name>EGY | CBC</display-name>
+  </channel>
+  <channel id="DMC.eg@SD">
+    <display-name>EGY | DMC FHD</display-name>
+  </channel>
+  <channel id="OnE.eg@SD">
+    <display-name>EGY | ON E</display-name>
+  </channel>
+  <channel id="RotanaCinemaEgypt.eg@SD">
+    <display-name>ROTANA CINEMA EGY 4K</display-name>
+  </channel>
+  <channel id="RotanaCinemaKSA.sa@SD">
+    <display-name>ROTANA CINEMA KSA 4K</display-name>
+  </channel>
+  <channel id="RotanaComedy.sa@SD">
+    <display-name>ROTANA COMEDY 4K</display-name>
+  </channel>
+  <channel id="MBC1.ae@SD">
+    <display-name>MBC 1 4K</display-name>
+  </channel>
+  <channel id="MBC2.ae@SD">
+    <display-name>MBC 2 4K</display-name>
+  </channel>
+  <channel id="MBC3.ae@SD">
+    <display-name>MBC 3 4K</display-name>
+  </channel>
+  <channel id="MBC4.ae@SD">
+    <display-name>MBC 4 4K</display-name>
+  </channel>
+  <channel id="MBC5.ae@SD">
+    <display-name>MBC 5 4K</display-name>
+  </channel>
+  <channel id="MBCMasrDrama.sa@SD">
+    <display-name>MBC MASR DRAMA 4K</display-name>
+  </channel>
+  <channel id="MBCMasr.eg@SD">
+    <display-name>MBC Masr 1 4K</display-name>
+  </channel>
+  <channel id="MBCMasr2.eg@SD">
+    <display-name>MBC Masr 2 4K</display-name>
+  </channel>
+  <channel id="MBCMax.ae@SD">
+    <display-name>MBC MAX 4K</display-name>
+  </channel>
+  <channel id="OSNYahala.ae@SD">
+    <display-name>OSN Yahala FHD</display-name>
+  </channel>
+  <channel id="OSNMoviesAction.ae@SD">
+    <display-name>OSN MOVIES ACTION FHD</display-name>
+  </channel>
+  <channel id="OSNMoviesPremiere.ae@SD">
+    <display-name>OSN MOVIES Premiere FHD</display-name>
+  </channel>
+  <channel id="OSNMoviesHollywood.ae@SD">
+    <display-name>OSN MOVIES Hollywood</display-name>
+  </channel>
+  <channel id="5666">
+    <display-name>OSN Movies Family FHD</display-name>
+  </channel>
+  <channel id="OSNComedy.ae@SD">
+    <display-name>OSN Comedy 4k</display-name>
+  </channel>
+  <channel id="208">
+    <display-name>OSN Showcase Classics 4k</display-name>
+  </channel>
+  <channel id="OSNShowcase.ae@SD">
+    <display-name>OSN Showcase 4k</display-name>
+  </channel>
+  <channel id="DubaiOne.ae@SD">
+    <display-name>OSN ONE 4k</display-name>
+  </channel>
+  <channel id="beINMovies1Premiere.qa@SD">
+    <display-name>BEIN MOVIES PREMIERE</display-name>
+  </channel>
+  <channel id="beINMovies2Action.qa@SD">
+    <display-name>BEIN MOVIES ACTION</display-name>
+  </channel>
+  <channel id="beINMovies3Drama.qa@SD">
+    <display-name>BEIN MOVIES DRAMA</display-name>
+  </channel>
+  <channel id="beINMovies4Family.qa@SD">
+    <display-name>BEIN MOVIES FAMILY</display-name>
+  </channel>
+  <channel id="ARTHekayat.sa@SD">
+    <display-name>ART HEKAYAT</display-name>
+  </channel>
+  <channel id="ARTHekayat2.sa@SD">
+    <display-name>ART HEKAYAT 2</display-name>
+  </channel>
+  <channel id="ARTAflam1.sa@SD">
+    <display-name>ART AFLAM 1</display-name>
+  </channel>
+  <channel id="ARTAflam2.sa@SD">
+    <display-name>ART AFLAM 2</display-name>
+  </channel>
+  <channel id="ARTCinema.sa@SD">
+    <display-name>ART CINEMA</display-name>
+  </channel>
+  <channel id="MoviesAction.sa@SD">
+    <display-name>|AR| Movies Action</display-name>
+  </channel>
+  <channel id="Aflam.sa@SD">
+    <display-name>|AR| AFLAM</display-name>
+  </channel>
+  <channel id="OnTimeSports.ae@SD">
+    <display-name>ON Time Sports 1</display-name>
+  </channel>
+  <channel id="CNBCArabiya.ae@SD">
+    <display-name>CNBC Arabiya</display-name>
+  </channel>
+  <channel id="BEINBoxOffice1.qa@SD">
+    <display-name>BEIN BOXOFFICE 1</display-name>
+  </channel>
+  <channel id="BEINBoxOffice2.qa@SD">
+    <display-name>BEIN BOXOFFICE 2</display-name>
+  </channel>
+  <channel id="BEINStarAction.qa@SD">
+    <display-name>BEIN Star ACTION</display-name>
+  </channel>
+  <channel id="OSNKids.ae@SD">
+    <display-name>BEIN TCM</display-name>
+  </channel>
+  <channel id="RotanaClip.sa@SD">
+    <display-name>Rotana Clip</display-name>
+  </channel>
+</tv>

@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<channels>
+  <channel site="epgshare01.online" site_id="AE1#MBC.1.ae" lang="ar" xmltv_id="MBC1.ae@SD">MBC 1</channel>
+  <channel site="epgshare01.online" site_id="AE1#MBC.2.ae" lang="ar" xmltv_id="MBC2.ae@SD">MBC 2</channel>
+  <channel site="epgshare01.online" site_id="AE1#MBC.4.ae" lang="ar" xmltv_id="MBC4.ae@SD">MBC 4</channel>
+  <channel site="epgshare01.online" site_id="AE1#MBC.Drama.ae" lang="ar" xmltv_id="MBCDrama.ae@SD">MBC Drama</channel>
+  <channel site="epgshare01.online" site_id="AE1#MBC.Action.ae" lang="ar" xmltv_id="MBCAction.ae@SD">MBC Action</channel>
+  <channel site="epgshare01.online" site_id="AE1#MBC.Bollywood.ae" lang="ar" xmltv_id="MBCBollywood.ae@SD">MBC Bollywood</channel>
+  <channel site="epgshare01.online" site_id="AE1#MBC.Masr.HD.ae" lang="ar" xmltv_id="MBCMasrHD.ae@SD">MBC Masr HD</channel>
+  <channel site="epgshare01.online" site_id="AE1#Rotana.Khalijia.ae" lang="ar" xmltv_id="RotanaKhalijia.ae@SD">Rotana Khalijia</channel>
+  <channel site="epgshare01.online" site_id="AE1#ar:.روتانا.سينما.السعودية.ae" lang="ar" xmltv_id="RotanaCinemaKSA.ae@SD">Rotana Cinema KSA</channel>
+  <channel site="epgshare01.online" site_id="AE1#ar:.روتانا.سينما.مصر.ae" lang="ar" xmltv_id="RotanaCinemaEgypt.ae@SD">Rotana Cinema Egypt</channel>
+  <channel site="epgshare01.online" site_id="AE1#ar:.روتانا.كلاسيك.ae" lang="ar" xmltv_id="RotanaClassic.ae@SD">Rotana Classic</channel>
+  <channel site="epgshare01.online" site_id="AE1#Rotana.Drama.ae" lang="ar" xmltv_id="RotanaDrama.ae@SD">Rotana Drama</channel>
+  <channel site="epgshare01.online" site_id="AE1#ar:.زي.أفلام.-.مباشر.ae" lang="ar" xmltv_id="ZeeAflam.ae@SD">Zee Aflam</channel>
+  <channel site="epgshare01.online" site_id="AE1#Zee.Alwan.ae" lang="ar" xmltv_id="ZeeAlwan.ae@SD">Zee Alwan</channel>
+  <channel site="epgshare01.online" site_id="AE1#LBC.ae" lang="ar" xmltv_id="LBC.ae@SD">LBC</channel>
+  <channel site="epgshare01.online" site_id="AE1#On.Drama.ae" lang="ar" xmltv_id="OnDrama.ae@SD">On Drama</channel>
+  <channel site="epgshare01.online" site_id="AE1#Nile.Cinema.ae" lang="ar" xmltv_id="NileCinema.ae@SD">Nile Cinema</channel>
+  <channel site="epgshare01.online" site_id="AE1#MBC.Masr.2.HD.ae" lang="ar" xmltv_id="MBCMasr2HD.ae@SD">MBC Masr 2 HD</channel>
+  <channel site="epgshare01.online" site_id="AE1#AD.Sports.1.HD.ae" lang="ar" xmltv_id="ADSports1HD.ae@SD">AD Sports 1 HD</channel>
+  <channel site="epgshare01.online" site_id="AE1#AD.Sports.2.HD.ae" lang="ar" xmltv_id="ADSports2HD.ae@SD">AD Sports 2 HD</channel>
+  <channel site="epgshare01.online" site_id="AE1#Sharjah.Sports.HD.ae" lang="ar" xmltv_id="SharjahSportsHD.ae@SD">Sharjah Sports HD</channel>
+  <channel site="epgshare01.online" site_id="AE1#KSA.sports.1.ae" lang="ar" xmltv_id="KSAsports1.ae@SD">KSA sports 1</channel>
+  <channel site="epgshare01.online" site_id="AE1#KSA.sports.2.HD.ae" lang="ar" xmltv_id="KSAsports2HD.ae@SD">KSA sports 2 HD</channel>
+  <channel site="epgshare01.online" site_id="AE1#Al.Resala.ae" lang="ar" xmltv_id="AlResala.ae@SD">Al Resala</channel>
+  <channel site="epgshare01.online" site_id="AE1#Al.Majd.ae" lang="ar" xmltv_id="AlMajd.ae@SD">Al Majd</channel>
+  <channel site="epgshare01.online" site_id="AE1#Al.Majd.Holy.Quran.ae" lang="ar" xmltv_id="AlMajdHolyQuran.ae@SD">Al Majd Holy Quran</channel>
+  <channel site="epgshare01.online" site_id="AE1#MBC.3.ae" lang="ar" xmltv_id="MBC3.ae@SD">MBC 3</channel>
+  <channel site="epgshare01.online" site_id="AE1#Rotana.Music.ae" lang="ar" xmltv_id="RotanaMusic.ae@SD">Rotana Music</channel>
+  <channel site="epgshare01.online" site_id="AE1#Rotana.Clip.ae" lang="ar" xmltv_id="RotanaClip.ae@SD">Rotana Clip</channel>
+  <channel site="epgshare01.online" site_id="AE1#Mazzika.ae" lang="ar" xmltv_id="Mazzika.ae@SD">Mazzika</channel>
+  <channel site="epgshare01.online" site_id="AE1#MBC.Masr.Drama.HD.ae" lang="ar" xmltv_id="MBCMasrDramaHD.ae@SD">MBC Masr Drama HD</channel>
+  <channel site="epgshare01.online" site_id="AE1#MBC.Iraq.HD.ae" lang="ar" xmltv_id="MBCIraqHD.ae@SD">MBC Iraq HD</channel>
+  <channel site="epgshare01.online" site_id="AE1#On.E.HD.ae" lang="ar" xmltv_id="OnEHD.ae@SD">On E HD</channel>
+  <channel site="epgshare01.online" site_id="AE1#Nile.Life.ae" lang="ar" xmltv_id="NileLife.ae@SD">Nile Life</channel>
+  <channel site="epgshare01.online" site_id="AE1#Zee.Alwan.Egypt.ae" lang="ar" xmltv_id="ZeeAlwanEgypt.ae@SD">Zee Alwan Egypt</channel>
+  <channel site="epgshare01.online" site_id="AE1#Cima.ae" lang="ar" xmltv_id="Cima.ae@SD">Cima</channel>
+  <channel site="epgshare01.online" site_id="AE1#Nile.Comedy.ae" lang="ar" xmltv_id="NileComedy.ae@SD">Nile Comedy</channel>
+  <channel site="epgshare01.online" site_id="AE1#Nile.Drama.ae" lang="ar" xmltv_id="NileDrama.ae@SD">Nile Drama</channel>
+  <channel site="epgshare01.online" site_id="AE1#Nile.Family.ae" lang="ar" xmltv_id="NileFamily.ae@SD">Nile Family</channel>
+  <channel site="epgshare01.online" site_id="AE1#Beirut.Aflam.ae" lang="ar" xmltv_id="BeirutAflam.ae@SD">Beirut Aflam</channel>
+  <channel site="epgshare01.online" site_id="AE1#Beirut.Alyoom.ae" lang="ar" xmltv_id="BeirutAlyoom.ae@SD">Beirut Alyoom</channel>
+  <channel site="epgshare01.online" site_id="AE1#Beirut.Cinema.ae" lang="ar" xmltv_id="BeirutCinema.ae@SD">Beirut Cinema</channel>
+  <channel site="epgshare01.online" site_id="AE1#Beirut.Drama.ae" lang="ar" xmltv_id="BeirutDrama.ae@SD">Beirut Drama</channel>
+  <channel site="epgshare01.online" site_id="AE1#Nile.Culture.ae" lang="ar" xmltv_id="NileCulture.ae@SD">Nile Culture</channel>
+  <channel site="epgshare01.online" site_id="AE1#beIN.Sports.HD.ae" lang="ar" xmltv_id="beINSportsHD.ae@SD">beIN Sports HD</channel>
+  <channel site="epgshare01.online" site_id="AE1#beIN.Sports.News.ae" lang="ar" xmltv_id="beINSportsNews.ae@SD">beIN Sports News</channel>
+  <channel site="epgshare01.online" site_id="AE1#Palestine.Sport.ae" lang="ar" xmltv_id="PalestineSport.ae@SD">Palestine Sport</channel>
+  <channel site="epgshare01.online" site_id="AE1#Jordan.Sport.HD.ae" lang="ar" xmltv_id="JordanSportHD.ae@SD">Jordan Sport HD</channel>
+  <channel site="epgshare01.online" site_id="AE1#KSA.Sports.3.HD.ae" lang="ar" xmltv_id="KSASports3HD.ae@SD">KSA Sports 3 HD</channel>
+  <channel site="epgshare01.online" site_id="AE1#Kuwait.Sport.HD.ae" lang="ar" xmltv_id="KuwaitSportHD.ae@SD">Kuwait Sport HD</channel>
+  <channel site="epgshare01.online" site_id="AE1#Kuwait.TV.Sport.Plus.HD.ae" lang="ar" xmltv_id="KuwaitTVSportPlusHD.ae@SD">Kuwait TV Sport Plus HD</channel>
+  <channel site="epgshare01.online" site_id="AE1#Oman.TV.Sport.HD.ae" lang="ar" xmltv_id="OmanTVSportHD.ae@SD">Oman TV Sport HD</channel>
+  <channel site="epgshare01.online" site_id="AE1#On.Time.Sports.HD.ae" lang="ar" xmltv_id="OnTimeSportsHD.ae@SD">On Time Sports HD</channel>
+  <channel site="epgshare01.online" site_id="AE1#On.Time.Sport.2.HD.ae" lang="ar" xmltv_id="OnTimeSport2HD.ae@SD">On Time Sport 2 HD</channel>
+  <channel site="epgshare01.online" site_id="AE1#Nile.Sport.ae" lang="ar" xmltv_id="NileSport.ae@SD">Nile Sport</channel>
+  <channel site="epgshare01.online" site_id="AE1#Al.Ahly.TV.HD.ae" lang="ar" xmltv_id="AlAhlyTVHD.ae@SD">Al Ahly TV HD</channel>
+  <channel site="epgshare01.online" site_id="AE1#Zamalek.TV.ae" lang="ar" xmltv_id="ZamalekTV.ae@SD">Zamalek TV</channel>
+  <channel site="epgshare01.online" site_id="AE1#Hogan.TV.ae" lang="ar" xmltv_id="HoganTV.ae@SD">Hogan TV</channel>
+  <channel site="epgshare01.online" site_id="AE1#Yalla.Mosar3a.ae" lang="ar" xmltv_id="YallaMosar3a.ae@SD">Yalla Mosar3a</channel>
+  <channel site="epgshare01.online" site_id="AE1#Libya.Sport.ae" lang="ar" xmltv_id="LibyaSport.ae@SD">Libya Sport</channel>
+  <channel site="epgshare01.online" site_id="AE1#Libya.Sport.2.HD.ae" lang="ar" xmltv_id="LibyaSport2HD.ae@SD">Libya Sport 2 HD</channel>
+  <channel site="epgshare01.online" site_id="AE1#Alkass.One.HD.ae" lang="ar" xmltv_id="AlkassOneHD.ae@SD">Alkass One HD</channel>
+  <channel site="epgshare01.online" site_id="AE1#Alkass.Two.HD.ae" lang="ar" xmltv_id="AlkassTwoHD.ae@SD">Alkass Two HD</channel>
+  <channel site="epgshare01.online" site_id="AE1#Alkass.Three.ae" lang="ar" xmltv_id="AlkassThree.ae@SD">Alkass Three</channel>
+  <channel site="epgshare01.online" site_id="AE1#Alkass.Four.ae" lang="ar" xmltv_id="AlkassFour.ae@SD">Alkass Four</channel>
+  <channel site="epgshare01.online" site_id="AE1#Al.Iraqiya.Sport.HD.ae" lang="ar" xmltv_id="AlIraqiyaSportHD.ae@SD">Al Iraqiya Sport HD</channel>
+  <channel site="epgshare01.online" site_id="AE1#Sports.First.ae" lang="ar" xmltv_id="SportsFirst.ae@SD">Sports First</channel>
+  <channel site="epgshare01.online" site_id="AE1#Nile.News.ae" lang="ar" xmltv_id="NileNews.ae@SD">Nile News</channel>
+  <channel site="epgshare01.online" site_id="AE1#Nile.TV.ae" lang="ar" xmltv_id="NileTV.ae@SD">Nile TV</channel>
+  <channel site="epgshare01.online" site_id="AE1#Dubai.Sports.2.ae" lang="ar" xmltv_id="DubaiSports2.ae@SD">Dubai Sports 2</channel>
+  <channel site="epgshare01.online" site_id="AE1#Dubai.Racing.2.ae" lang="ar" xmltv_id="DubaiRacing2.ae@SD">Dubai Racing 2</channel>
+  <channel site="epgshare01.online" site_id="AE1#Dubai.Sports.1.ae" lang="ar" xmltv_id="DubaiSports1.ae@SD">Dubai Sports 1</channel>
+  <channel site="epgshare01.online" site_id="AE1#Dubai.Racing.1.ae" lang="ar" xmltv_id="DubaiRacing1.ae@SD">Dubai Racing 1</channel>
+  <channel site="epgshare01.online" site_id="AE1#en:.Rotana.Comedy.ae" lang="ar" xmltv_id="RotanaComedy.ae@SD">Rotana Comedy</channel>
+</channels>

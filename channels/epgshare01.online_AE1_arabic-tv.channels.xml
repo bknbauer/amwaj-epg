@@ -1,0 +1,346 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<channels>
+  <channel site="epgshare01.online" site_id="AE1#Abu.Dhabi.HD.ae" lang="ar" xmltv_id="AbuDhabiHD.ae@SD">Abu Dhabi HD</channel>
+  <channel site="epgshare01.online" site_id="AE1#Emarat.HD.ae" lang="ar" xmltv_id="EmaratHD.ae@SD">Emarat HD</channel>
+  <channel site="epgshare01.online" site_id="AE1#Nat.Geo.Abu.Dhabi.HD.ae" lang="ar" xmltv_id="NatGeoAbuDhabiHD.ae@SD">Nat Geo Abu Dhabi HD</channel>
+  <channel site="epgshare01.online" site_id="AE1#Al.Arabiya.HD.ae" lang="ar" xmltv_id="AlArabiyaHD.ae@SD">Al Arabiya HD</channel>
+  <channel site="epgshare01.online" site_id="AE1#Al.Hadath.ae" lang="ar" xmltv_id="AlHadath.ae@SD">Al Hadath</channel>
+  <channel site="epgshare01.online" site_id="AE1#en:.Sky.News.Arabia.-.Live.ae" lang="ar" xmltv_id="SkyNewsArabiaHD.ae@SD">Sky News Arabia HD</channel>
+  <channel site="epgshare01.online" site_id="AE1#Saudi.Al.Ekhbariya.HD.ae" lang="ar" xmltv_id="SaudiAlEkhbariyaHD.ae@SD">Saudi Al Ekhbariya HD</channel>
+  <channel site="epgshare01.online" site_id="AE1#BBC.Arabic.ae" lang="ar" xmltv_id="BBCArabic.ae@SD">BBC Arabic</channel>
+  <channel site="epgshare01.online" site_id="AE1#Extra.News.HD.ae" lang="ar" xmltv_id="ExtraNewsHD.ae@SD">Extra News HD</channel>
+  <channel site="epgshare01.online" site_id="AE1#RT.Arabic.HD.ae" lang="ar" xmltv_id="RTArabicHD.ae@SD">RT Arabic HD</channel>
+  <channel site="epgshare01.online" site_id="AE1#CGTN.Arabic.ae" lang="ar" xmltv_id="CGTNArabic.ae@SD">CGTN Arabic</channel>
+  <channel site="epgshare01.online" site_id="AE1#en:.France.24.Arabic.ae" lang="ar" xmltv_id="France24Arabic.ae@SD">France 24 Arabic</channel>
+  <channel site="epgshare01.online" site_id="AE1#CBC.ae" lang="ar" xmltv_id="CBC.ae@SD">CBC</channel>
+  <channel site="epgshare01.online" site_id="AE1#Sudan.TV.ae" lang="ar" xmltv_id="SudanTV.ae@SD">Sudan TV</channel>
+  <channel site="epgshare01.online" site_id="AE1#Kuwait.TV.1.HD.ae" lang="ar" xmltv_id="KuwaitTV1HD.ae@SD">Kuwait TV 1 HD</channel>
+  <channel site="epgshare01.online" site_id="AE1#Jordan.TV.HD.ae" lang="ar" xmltv_id="JordanTVHD.ae@SD">Jordan TV HD</channel>
+  <channel site="epgshare01.online" site_id="AE1#Roya.TV.HD.ae" lang="ar" xmltv_id="RoyaTVHD.ae@SD">Roya TV HD</channel>
+  <channel site="epgshare01.online" site_id="AE1#Sada.El.Balad.ae" lang="ar" xmltv_id="SadaElBalad.ae@SD">Sada El Balad</channel>
+  <channel site="epgshare01.online" site_id="AE1#DMC.ae" lang="ar" xmltv_id="DMC.ae@SD">DMC</channel>
+  <channel site="epgshare01.online" site_id="AE1#Sharjah.HD.ae" lang="ar" xmltv_id="SharjahHD.ae@SD">Sharjah HD</channel>
+  <channel site="epgshare01.online" site_id="AE1#SBC.HD.ae" lang="ar" xmltv_id="SBCHD.ae@SD">SBC HD</channel>
+  <channel site="epgshare01.online" site_id="AE1#Saudi.HD.ae" lang="ar" xmltv_id="SaudiHD.ae@SD">Saudi HD</channel>
+  <channel site="epgshare01.online" site_id="AE1#Yas.TV.HD.ae" lang="ar" xmltv_id="YasTVHD.ae@SD">Yas TV HD</channel>
+  <channel site="epgshare01.online" site_id="AE1#Sharjah.Quran.TV.ae" lang="ar" xmltv_id="SharjahQuranTV.ae@SD">Sharjah Quran TV</channel>
+  <channel site="epgshare01.online" site_id="AE1#Saudi.Quran.TV.HD.ae" lang="ar" xmltv_id="SaudiQuranTVHD.ae@SD">Saudi Quran TV HD</channel>
+  <channel site="epgshare01.online" site_id="AE1#Saudi.Sunna.TV.HD.ae" lang="ar" xmltv_id="SaudiSunnaTVHD.ae@SD">Saudi Sunna TV HD</channel>
+  <channel site="epgshare01.online" site_id="AE1#Majid.Kids.TV.HD.ae" lang="ar" xmltv_id="MajidKidsTVHD.ae@SD">Majid Kids TV HD</channel>
+  <channel site="epgshare01.online" site_id="AE1#CN.Arabic.ae" lang="ar" xmltv_id="CNArabic.ae@SD">CN Arabic</channel>
+  <channel site="epgshare01.online" site_id="AE1#Space.Toon.ae" lang="ar" xmltv_id="SpaceToon.ae@SD">Space Toon</channel>
+  <channel site="epgshare01.online" site_id="AE1#Chada.TV.ae" lang="ar" xmltv_id="ChadaTV.ae@SD">Chada TV</channel>
+  <channel site="epgshare01.online" site_id="AE1#BBC.World.News.ae" lang="ar" xmltv_id="BBCWorldNews.ae@SD">BBC World News</channel>
+  <channel site="epgshare01.online" site_id="AE1#CNN.International.ae" lang="ar" xmltv_id="CNNInternational.ae@SD">CNN International</channel>
+  <channel site="epgshare01.online" site_id="AE1#France.24.English.ae" lang="ar" xmltv_id="France24English.ae@SD">France 24 English</channel>
+  <channel site="epgshare01.online" site_id="AE1#CGTN.ae" lang="ar" xmltv_id="CGTN.ae@SD">CGTN</channel>
+  <channel site="epgshare01.online" site_id="AE1#Al.Oula.ae" lang="ar" xmltv_id="AlOula.ae@SD">Al Oula</channel>
+  <channel site="epgshare01.online" site_id="AE1#Al.Thanya.ae" lang="ar" xmltv_id="AlThanya.ae@SD">Al Thanya</channel>
+  <channel site="epgshare01.online" site_id="AE1#Al.Masriyah.ae" lang="ar" xmltv_id="AlMasriyah.ae@SD">Al Masriyah</channel>
+  <channel site="epgshare01.online" site_id="AE1#Al.Shams.TV.ae" lang="ar" xmltv_id="AlShamsTV.ae@SD">Al Shams TV</channel>
+  <channel site="epgshare01.online" site_id="AE1#Al.Hayah.HD.ae" lang="ar" xmltv_id="AlHayahHD.ae@SD">Al Hayah HD</channel>
+  <channel site="epgshare01.online" site_id="AE1#Al.Hayah.2.ae" lang="ar" xmltv_id="AlHayah2.ae@SD">Al Hayah 2</channel>
+  <channel site="epgshare01.online" site_id="AE1#Al.Kahera.Wal.Nas.ae" lang="ar" xmltv_id="AlKaheraWalNas.ae@SD">Al Kahera Wal Nas</channel>
+  <channel site="epgshare01.online" site_id="AE1#Al.Kahera.Wal.Nas.2.ae" lang="ar" xmltv_id="AlKaheraWalNas2.ae@SD">Al Kahera Wal Nas 2</channel>
+  <channel site="epgshare01.online" site_id="AE1#Al.Nahar.TV.ae" lang="ar" xmltv_id="AlNaharTV.ae@SD">Al Nahar TV</channel>
+  <channel site="epgshare01.online" site_id="AE1#El.Mehwar.HD.ae" lang="ar" xmltv_id="ElMehwarHD.ae@SD">El Mehwar HD</channel>
+  <channel site="epgshare01.online" site_id="AE1#Sada.El.Balad.2.ae" lang="ar" xmltv_id="SadaElBalad2.ae@SD">Sada El Balad 2</channel>
+  <channel site="epgshare01.online" site_id="AE1#Ten.ae" lang="ar" xmltv_id="Ten.ae@SD">Ten</channel>
+  <channel site="epgshare01.online" site_id="AE1#Egyptian.TV.HD.ae" lang="ar" xmltv_id="EgyptianTVHD.ae@SD">Egyptian TV HD</channel>
+  <channel site="epgshare01.online" site_id="AE1#Al.Kahera.3.ae" lang="ar" xmltv_id="AlKahera3.ae@SD">Al Kahera 3</channel>
+  <channel site="epgshare01.online" site_id="AE1#Al.Kanal.4.ae" lang="ar" xmltv_id="AlKanal4.ae@SD">Al Kanal 4</channel>
+  <channel site="epgshare01.online" site_id="AE1#Al.Askandria.5.ae" lang="ar" xmltv_id="AlAskandria5.ae@SD">Al Askandria 5</channel>
+  <channel site="epgshare01.online" site_id="AE1#Al.Delta.6.ae" lang="ar" xmltv_id="AlDelta6.ae@SD">Al Delta 6</channel>
+  <channel site="epgshare01.online" site_id="AE1#Al.Saeed.7.ae" lang="ar" xmltv_id="AlSaeed7.ae@SD">Al Saeed 7</channel>
+  <channel site="epgshare01.online" site_id="AE1#Teba.8.ae" lang="ar" xmltv_id="Teba8.ae@SD">Teba 8</channel>
+  <channel site="epgshare01.online" site_id="AE1#Extra.live.ae" lang="ar" xmltv_id="Extralive.ae@SD">Extra live</channel>
+  <channel site="epgshare01.online" site_id="AE1#Al.Ghad.ae" lang="ar" xmltv_id="AlGhad.ae@SD">Al Ghad</channel>
+  <channel site="epgshare01.online" site_id="AE1#Fujairah.HD.ae" lang="ar" xmltv_id="FujairahHD.ae@SD">Fujairah HD</channel>
+  <channel site="epgshare01.online" site_id="AE1#Saudi.Thikrayat.ae" lang="ar" xmltv_id="SaudiThikrayat.ae@SD">Saudi Thikrayat</channel>
+  <channel site="epgshare01.online" site_id="AE1#Saudia.Alaan.TV.ae" lang="ar" xmltv_id="SaudiaAlaanTV.ae@SD">Saudia Alaan TV</channel>
+  <channel site="epgshare01.online" site_id="AE1#Bahrain.TV.HD.ae" lang="ar" xmltv_id="BahrainTVHD.ae@SD">Bahrain TV HD</channel>
+  <channel site="epgshare01.online" site_id="AE1#Bahrain.International.ae" lang="ar" xmltv_id="BahrainInternational.ae@SD">Bahrain International</channel>
+  <channel site="epgshare01.online" site_id="AE1#Al.Rai.TV.ae" lang="ar" xmltv_id="AlRaiTV.ae@SD">Al Rai TV</channel>
+  <channel site="epgshare01.online" site_id="AE1#Kuwait.TV.2.HD.ae" lang="ar" xmltv_id="KuwaitTV2HD.ae@SD">Kuwait TV 2 HD</channel>
+  <channel site="epgshare01.online" site_id="AE1#Kuwait.Al.Akhbar.ae" lang="ar" xmltv_id="KuwaitAlAkhbar.ae@SD">Kuwait Al Akhbar</channel>
+  <channel site="epgshare01.online" site_id="AE1#Oman.TV.HD.ae" lang="ar" xmltv_id="OmanTVHD.ae@SD">Oman TV HD</channel>
+  <channel site="epgshare01.online" site_id="AE1#Oman.TV.Mubasher.HD.ae" lang="ar" xmltv_id="OmanTVMubasherHD.ae@SD">Oman TV Mubasher HD</channel>
+  <channel site="epgshare01.online" site_id="AE1#Al.Rayyan.HD.ae" lang="ar" xmltv_id="AlRayyanHD.ae@SD">Al Rayyan HD</channel>
+  <channel site="epgshare01.online" site_id="AE1#Qatar.TV.HD.ae" lang="ar" xmltv_id="QatarTVHD.ae@SD">Qatar TV HD</channel>
+  <channel site="epgshare01.online" site_id="AE1#Qatar.2.HD.ae" lang="ar" xmltv_id="Qatar2HD.ae@SD">Qatar 2 HD</channel>
+  <channel site="epgshare01.online" site_id="AE1#Yemen.TV.ae" lang="ar" xmltv_id="YemenTV.ae@SD">Yemen TV</channel>
+  <channel site="epgshare01.online" site_id="AE1#Aden.TV.ae" lang="ar" xmltv_id="AdenTV.ae@SD">Aden TV</channel>
+  <channel site="epgshare01.online" site_id="AE1#Yemen.Shabab.ae" lang="ar" xmltv_id="YemenShabab.ae@SD">Yemen Shabab</channel>
+  <channel site="epgshare01.online" site_id="AE1#Reef.AlYemen.ae" lang="ar" xmltv_id="ReefAlYemen.ae@SD">Reef AlYemen</channel>
+  <channel site="epgshare01.online" site_id="AE1#Al.Aoula.ae" lang="ar" xmltv_id="AlAoula.ae@SD">Al Aoula</channel>
+  <channel site="epgshare01.online" site_id="AE1#2M.Monde.ae" lang="ar" xmltv_id="2MMonde.ae@SD">2M Monde</channel>
+  <channel site="epgshare01.online" site_id="AE1#Canal.Algerie.ae" lang="ar" xmltv_id="CanalAlgerie.ae@SD">Canal Algerie</channel>
+  <channel site="epgshare01.online" site_id="AE1#Algérie.4.ae" lang="ar" xmltv_id="Algrie4.ae@SD">Algérie 4</channel>
+  <channel site="epgshare01.online" site_id="AE1#Algérie.6.HD.ae" lang="ar" xmltv_id="Algrie6HD.ae@SD">Algérie 6 HD</channel>
+  <channel site="epgshare01.online" site_id="AE1#Echorouk.TV.HD.ae" lang="ar" xmltv_id="EchoroukTVHD.ae@SD">Echorouk TV HD</channel>
+  <channel site="epgshare01.online" site_id="AE1#One.TV.ae" lang="ar" xmltv_id="OneTV.ae@SD">One TV</channel>
+  <channel site="epgshare01.online" site_id="AE1#Al.Djazair.N°1.ae" lang="ar" xmltv_id="AlDjazairN1.ae@SD">Al Djazair N°1</channel>
+  <channel site="epgshare01.online" site_id="AE1#Tunisia.Nat.1.ae" lang="ar" xmltv_id="TunisiaNat1.ae@SD">Tunisia Nat 1</channel>
+  <channel site="epgshare01.online" site_id="AE1#Tunisia.Nat.2.ae" lang="ar" xmltv_id="TunisiaNat2.ae@SD">Tunisia Nat 2</channel>
+  <channel site="epgshare01.online" site_id="AE1#EL.FadjrDrama.DZ.HD.ae" lang="ar" xmltv_id="ELFadjrDramaDZHD.ae@SD">EL FadjrDrama DZ HD</channel>
+  <channel site="epgshare01.online" site_id="AE1#Amman.TV.HD.ae" lang="ar" xmltv_id="AmmanTVHD.ae@SD">Amman TV HD</channel>
+  <channel site="epgshare01.online" site_id="AE1#Al.Mamlaka.TV.HD.ae" lang="ar" xmltv_id="AlMamlakaTVHD.ae@SD">Al Mamlaka TV HD</channel>
+  <channel site="epgshare01.online" site_id="AE1#Al.Iraqiya.HD.ae" lang="ar" xmltv_id="AlIraqiyaHD.ae@SD">Al Iraqiya HD</channel>
+  <channel site="epgshare01.online" site_id="AE1#Al.Sharqiya.TV.HD.ae" lang="ar" xmltv_id="AlSharqiyaTVHD.ae@SD">Al Sharqiya TV HD</channel>
+  <channel site="epgshare01.online" site_id="AE1#Al.Sumaria.TV.ae" lang="ar" xmltv_id="AlSumariaTV.ae@SD">Al Sumaria TV</channel>
+  <channel site="epgshare01.online" site_id="AE1#Al.Rasheed.TV.HD.ae" lang="ar" xmltv_id="AlRasheedTVHD.ae@SD">Al Rasheed TV HD</channel>
+  <channel site="epgshare01.online" site_id="AE1#Iraq.Al.Hadath.ae" lang="ar" xmltv_id="IraqAlHadath.ae@SD">Iraq Al Hadath</channel>
+  <channel site="epgshare01.online" site_id="AE1#Iraq.24.HD.ae" lang="ar" xmltv_id="Iraq24HD.ae@SD">Iraq 24 HD</channel>
+  <channel site="epgshare01.online" site_id="AE1#Karbala.TV.HD.ae" lang="ar" xmltv_id="KarbalaTVHD.ae@SD">Karbala TV HD</channel>
+  <channel site="epgshare01.online" site_id="AE1#Al.Forat.ae" lang="ar" xmltv_id="AlForat.ae@SD">Al Forat</channel>
+  <channel site="epgshare01.online" site_id="AE1#Iraq.Now.ae" lang="ar" xmltv_id="IraqNow.ae@SD">Iraq Now</channel>
+  <channel site="epgshare01.online" site_id="AE1#Alawla.ae" lang="ar" xmltv_id="Alawla.ae@SD">Alawla</channel>
+  <channel site="epgshare01.online" site_id="AE1#One.America.News.Network.ae" lang="ar" xmltv_id="OneAmericaNewsNetwork.ae@SD">One America News Network</channel>
+  <channel site="epgshare01.online" site_id="AE1#Al.Iraqiya.Turkuman.ae" lang="ar" xmltv_id="AlIraqiyaTurkuman.ae@SD">Al Iraqiya Turkuman</channel>
+  <channel site="epgshare01.online" site_id="AE1#Iraqia.Syriac.ae" lang="ar" xmltv_id="IraqiaSyriac.ae@SD">Iraqia Syriac</channel>
+  <channel site="epgshare01.online" site_id="AE1#China.Arab.TV.ae" lang="ar" xmltv_id="ChinaArabTV.ae@SD">China Arab TV</channel>
+  <channel site="epgshare01.online" site_id="AE1#Wedotv.Big.Stories.ae" lang="ar" xmltv_id="WedotvBigStories.ae@SD">Wedotv Big Stories</channel>
+  <channel site="epgshare01.online" site_id="AE1#Mix.bel.Araby.TV.ae" lang="ar" xmltv_id="MixbelArabyTV.ae@SD">Mix bel Araby TV</channel>
+  <channel site="epgshare01.online" site_id="AE1#Al.Hayah.Mosalsalat.ae" lang="ar" xmltv_id="AlHayahMosalsalat.ae@SD">Al Hayah Mosalsalat</channel>
+  <channel site="epgshare01.online" site_id="AE1#Al.Nahar.Drama.ae" lang="ar" xmltv_id="AlNaharDrama.ae@SD">Al Nahar Drama</channel>
+  <channel site="epgshare01.online" site_id="AE1#CBC.Drama.ae" lang="ar" xmltv_id="CBCDrama.ae@SD">CBC Drama</channel>
+  <channel site="epgshare01.online" site_id="AE1#DMC.Drama.ae" lang="ar" xmltv_id="DMCDrama.ae@SD">DMC Drama</channel>
+  <channel site="epgshare01.online" site_id="AE1#Sada.El.Balad.Drama.ae" lang="ar" xmltv_id="SadaElBaladDrama.ae@SD">Sada El Balad Drama</channel>
+  <channel site="epgshare01.online" site_id="AE1#Al.Rayyan.Al.Qadeem.HD.ae" lang="ar" xmltv_id="AlRayyanAlQadeemHD.ae@SD">Al Rayyan Al Qadeem HD</channel>
+  <channel site="epgshare01.online" site_id="AE1#Panorama.Drama.ae" lang="ar" xmltv_id="PanoramaDrama.ae@SD">Panorama Drama</channel>
+  <channel site="epgshare01.online" site_id="AE1#Panorama.Drama.2.ae" lang="ar" xmltv_id="PanoramaDrama2.ae@SD">Panorama Drama 2</channel>
+  <channel site="epgshare01.online" site_id="AE1#Panorama.Film.ae" lang="ar" xmltv_id="PanoramaFilm.ae@SD">Panorama Film</channel>
+  <channel site="epgshare01.online" site_id="AE1#Maspero.Zaman.ae" lang="ar" xmltv_id="MasperoZaman.ae@SD">Maspero Zaman</channel>
+  <channel site="epgshare01.online" site_id="AE1#El.Omda.Drama.ae" lang="ar" xmltv_id="ElOmdaDrama.ae@SD">El Omda Drama</channel>
+  <channel site="epgshare01.online" site_id="AE1#El.Omda.Hekayat.Film.ae" lang="ar" xmltv_id="ElOmdaHekayatFilm.ae@SD">El Omda Hekayat Film</channel>
+  <channel site="epgshare01.online" site_id="AE1#El.Omda.Al.yom.ae" lang="ar" xmltv_id="ElOmdaAlyom.ae@SD">El Omda Al yom</channel>
+  <channel site="epgshare01.online" site_id="AE1#Elasema.welanas.ae" lang="ar" xmltv_id="Elasemawelanas.ae@SD">Elasema welanas</channel>
+  <channel site="epgshare01.online" site_id="AE1#Alking.Drama.TV.ae" lang="ar" xmltv_id="AlkingDramaTV.ae@SD">Alking Drama TV</channel>
+  <channel site="epgshare01.online" site_id="AE1#One.Movies.ae" lang="ar" xmltv_id="OneMovies.ae@SD">One Movies</channel>
+  <channel site="epgshare01.online" site_id="AE1#One.Drama.ae" lang="ar" xmltv_id="OneDrama.ae@SD">One Drama</channel>
+  <channel site="epgshare01.online" site_id="AE1#Al.Shasha.Cinema.ae" lang="ar" xmltv_id="AlShashaCinema.ae@SD">Al Shasha Cinema</channel>
+  <channel site="epgshare01.online" site_id="AE1#Al.Shasha.Musalsalat.ae" lang="ar" xmltv_id="AlShashaMusalsalat.ae@SD">Al Shasha Musalsalat</channel>
+  <channel site="epgshare01.online" site_id="AE1#Al.Shasha.Hekayat.ae" lang="ar" xmltv_id="AlShashaHekayat.ae@SD">Al Shasha Hekayat</channel>
+  <channel site="epgshare01.online" site_id="AE1#Al.Shasha.Drama.ae" lang="ar" xmltv_id="AlShashaDrama.ae@SD">Al Shasha Drama</channel>
+  <channel site="epgshare01.online" site_id="AE1#Al.Shasha.Film.ae" lang="ar" xmltv_id="AlShashaFilm.ae@SD">Al Shasha Film</channel>
+  <channel site="epgshare01.online" site_id="AE1#Al.Shasha.Alwan.ae" lang="ar" xmltv_id="AlShashaAlwan.ae@SD">Al Shasha Alwan</channel>
+  <channel site="epgshare01.online" site_id="AE1#AlSukariya.Drama.ae" lang="ar" xmltv_id="AlSukariyaDrama.ae@SD">AlSukariya Drama</channel>
+  <channel site="epgshare01.online" site_id="AE1#Sukariya.Cinema.ae" lang="ar" xmltv_id="SukariyaCinema.ae@SD">Sukariya Cinema</channel>
+  <channel site="epgshare01.online" site_id="AE1#Sukariya.Hekayat.ae" lang="ar" xmltv_id="SukariyaHekayat.ae@SD">Sukariya Hekayat</channel>
+  <channel site="epgshare01.online" site_id="AE1#Sukariya.Zaman.ae" lang="ar" xmltv_id="SukariyaZaman.ae@SD">Sukariya Zaman</channel>
+  <channel site="epgshare01.online" site_id="AE1#Sukariya.Classic.ae" lang="ar" xmltv_id="SukariyaClassic.ae@SD">Sukariya Classic</channel>
+  <channel site="epgshare01.online" site_id="AE1#Elzaeem.Cinema.ae" lang="ar" xmltv_id="ElzaeemCinema.ae@SD">Elzaeem Cinema</channel>
+  <channel site="epgshare01.online" site_id="AE1#Elzaeem.Drama.ae" lang="ar" xmltv_id="ElzaeemDrama.ae@SD">Elzaeem Drama</channel>
+  <channel site="epgshare01.online" site_id="AE1#Dolly.Drama.ae" lang="ar" xmltv_id="DollyDrama.ae@SD">Dolly Drama</channel>
+  <channel site="epgshare01.online" site_id="AE1#Dolly.Mosalsalat.ae" lang="ar" xmltv_id="DollyMosalsalat.ae@SD">Dolly Mosalsalat</channel>
+  <channel site="epgshare01.online" site_id="AE1#Dolly.Alyoom.ae" lang="ar" xmltv_id="DollyAlyoom.ae@SD">Dolly Alyoom</channel>
+  <channel site="epgshare01.online" site_id="AE1#Dolly.Cinema.ae" lang="ar" xmltv_id="DollyCinema.ae@SD">Dolly Cinema</channel>
+  <channel site="epgshare01.online" site_id="AE1#Dolly.Movies.ae" lang="ar" xmltv_id="DollyMovies.ae@SD">Dolly Movies</channel>
+  <channel site="epgshare01.online" site_id="AE1#Alfa.Cinema.ae" lang="ar" xmltv_id="AlfaCinema.ae@SD">Alfa Cinema</channel>
+  <channel site="epgshare01.online" site_id="AE1#Alfa.Drama.ae" lang="ar" xmltv_id="AlfaDrama.ae@SD">Alfa Drama</channel>
+  <channel site="epgshare01.online" site_id="AE1#Alfa.Hekayat.ae" lang="ar" xmltv_id="AlfaHekayat.ae@SD">Alfa Hekayat</channel>
+  <channel site="epgshare01.online" site_id="AE1#iFilm.Arabic.ae" lang="ar" xmltv_id="iFilmArabic.ae@SD">iFilm Arabic</channel>
+  <channel site="epgshare01.online" site_id="AE1#Al.Dafrah.HD.ae" lang="ar" xmltv_id="AlDafrahHD.ae@SD">Al Dafrah HD</channel>
+  <channel site="epgshare01.online" site_id="AE1#Mix.One.ae" lang="ar" xmltv_id="MixOne.ae@SD">Mix One</channel>
+  <channel site="epgshare01.online" site_id="AE1#Mix.ae" lang="ar" xmltv_id="Mix.ae@SD">Mix</channel>
+  <channel site="epgshare01.online" site_id="AE1#CBC.Sofra.ae" lang="ar" xmltv_id="CBCSofra.ae@SD">CBC Sofra</channel>
+  <channel site="epgshare01.online" site_id="AE1#Panorama.Food.ae" lang="ar" xmltv_id="PanoramaFood.ae@SD">Panorama Food</channel>
+  <channel site="epgshare01.online" site_id="AE1#Samira.HD.ae" lang="ar" xmltv_id="SamiraHD.ae@SD">Samira HD</channel>
+  <channel site="epgshare01.online" site_id="AE1#Zahra.TV.ae" lang="ar" xmltv_id="ZahraTV.ae@SD">Zahra TV</channel>
+  <channel site="epgshare01.online" site_id="AE1#Al.Araby.2.HD.ae" lang="ar" xmltv_id="AlAraby2HD.ae@SD">Al Araby 2 HD</channel>
+  <channel site="epgshare01.online" site_id="AE1#Baynounah.TV.HD.ae" lang="ar" xmltv_id="BaynounahTVHD.ae@SD">Baynounah TV HD</channel>
+  <channel site="epgshare01.online" site_id="AE1#Asharq.Documentary.HD.ae" lang="ar" xmltv_id="AsharqDocumentaryHD.ae@SD">Asharq Documentary HD</channel>
+  <channel site="epgshare01.online" site_id="AE1#Al.Jazeera.Documentary.HD.ae" lang="ar" xmltv_id="AlJazeeraDocumentaryHD.ae@SD">Al Jazeera Documentary HD</channel>
+  <channel site="epgshare01.online" site_id="AE1#Palestine.Edu.HD.ae" lang="ar" xmltv_id="PalestineEduHD.ae@SD">Palestine Edu HD</channel>
+  <channel site="epgshare01.online" site_id="AE1#Asharq.Discovery.HD.ae" lang="ar" xmltv_id="AsharqDiscoveryHD.ae@SD">Asharq Discovery HD</channel>
+  <channel site="epgshare01.online" site_id="AE1#Algérie.7.ae" lang="ar" xmltv_id="Algrie7.ae@SD">Algérie 7</channel>
+  <channel site="epgshare01.online" site_id="AE1#Algérie.8.HD.ae" lang="ar" xmltv_id="Algrie8HD.ae@SD">Algérie 8 HD</channel>
+  <channel site="epgshare01.online" site_id="AE1#Oman.TV.Culture.HD.ae" lang="ar" xmltv_id="OmanTVCultureHD.ae@SD">Oman TV Culture HD</channel>
+  <channel site="epgshare01.online" site_id="AE1#Yemen.Documentary.ae" lang="ar" xmltv_id="YemenDocumentary.ae@SD">Yemen Documentary</channel>
+  <channel site="epgshare01.online" site_id="AE1#Yemen.Education.ae" lang="ar" xmltv_id="YemenEducation.ae@SD">Yemen Education</channel>
+  <channel site="epgshare01.online" site_id="AE1#Sheba.TV.ae" lang="ar" xmltv_id="ShebaTV.ae@SD">Sheba TV</channel>
+  <channel site="epgshare01.online" site_id="AE1#Al.Wathaeqya.ae" lang="ar" xmltv_id="AlWathaeqya.ae@SD">Al Wathaeqya</channel>
+  <channel site="epgshare01.online" site_id="AE1#Marina.HD.ae" lang="ar" xmltv_id="MarinaHD.ae@SD">Marina HD</channel>
+  <channel site="epgshare01.online" site_id="AE1#NRT.2.HD.ae" lang="ar" xmltv_id="NRT2HD.ae@SD">NRT 2 HD</channel>
+  <channel site="epgshare01.online" site_id="AE1#Asharq.News.HD.ae" lang="ar" xmltv_id="AsharqNewsHD.ae@SD">Asharq News HD</channel>
+  <channel site="epgshare01.online" site_id="AE1#Al.Arabiya.Business.ae" lang="ar" xmltv_id="AlArabiyaBusiness.ae@SD">Al Arabiya Business</channel>
+  <channel site="epgshare01.online" site_id="AE1#Al.Mashhad.ae" lang="ar" xmltv_id="AlMashhad.ae@SD">Al Mashhad</channel>
+  <channel site="epgshare01.online" site_id="AE1#Al.Jazeera.HD.ae" lang="ar" xmltv_id="AlJazeeraHD.ae@SD">Al Jazeera HD</channel>
+  <channel site="epgshare01.online" site_id="AE1#Al.Jazeera.Mobasher.HD.ae" lang="ar" xmltv_id="AlJazeeraMobasherHD.ae@SD">Al Jazeera Mobasher HD</channel>
+  <channel site="epgshare01.online" site_id="AE1#Al.Jazeera.Mobasher.2.HD.ae" lang="ar" xmltv_id="AlJazeeraMobasher2HD.ae@SD">Al Jazeera Mobasher 2 HD</channel>
+  <channel site="epgshare01.online" site_id="AE1#Al.Araby.HD.ae" lang="ar" xmltv_id="AlArabyHD.ae@SD">Al Araby HD</channel>
+  <channel site="epgshare01.online" site_id="AE1#en:.CNBC.Arabiya.HD.ae" lang="ar" xmltv_id="CNBCArabiya.ae@SD">CNBC Arabiya</channel>
+  <channel site="epgshare01.online" site_id="AE1#DW.Arabia.HD.ae" lang="ar" xmltv_id="DWArabiaHD.ae@SD">DW Arabia HD</channel>
+  <channel site="epgshare01.online" site_id="AE1#Palestine.Live.HD.ae" lang="ar" xmltv_id="PalestineLiveHD.ae@SD">Palestine Live HD</channel>
+  <channel site="epgshare01.online" site_id="AE1#falestinona.TV.ae" lang="ar" xmltv_id="falestinonaTV.ae@SD">falestinona TV</channel>
+  <channel site="epgshare01.online" site_id="AE1#Al.Mayadeen.HD.ae" lang="ar" xmltv_id="AlMayadeenHD.ae@SD">Al Mayadeen HD</channel>
+  <channel site="epgshare01.online" site_id="AE1#Al.Iraqiya.News.HD.ae" lang="ar" xmltv_id="AlIraqiyaNewsHD.ae@SD">Al Iraqiya News HD</channel>
+  <channel site="epgshare01.online" site_id="AE1#Al.sharqiya.News.HD.ae" lang="ar" xmltv_id="AlsharqiyaNewsHD.ae@SD">Al sharqiya News HD</channel>
+  <channel site="epgshare01.online" site_id="AE1#Al.Rabiaa.HD.ae" lang="ar" xmltv_id="AlRabiaaHD.ae@SD">Al Rabiaa HD</channel>
+  <channel site="epgshare01.online" site_id="AE1#Al.Masar.TV.HD.ae" lang="ar" xmltv_id="AlMasarTVHD.ae@SD">Al Masar TV HD</channel>
+  <channel site="epgshare01.online" site_id="AE1#Al.Janoub.ae" lang="ar" xmltv_id="AlJanoub.ae@SD">Al Janoub</channel>
+  <channel site="epgshare01.online" site_id="AE1#Al.Anwar.TV.2.ae" lang="ar" xmltv_id="AlAnwarTV2.ae@SD">Al Anwar TV 2</channel>
+  <channel site="epgshare01.online" site_id="AE1#Al.Mawqef.ae" lang="ar" xmltv_id="AlMawqef.ae@SD">Al Mawqef</channel>
+  <channel site="epgshare01.online" site_id="AE1#M24.TV.ae" lang="ar" xmltv_id="M24TV.ae@SD">M24 TV</channel>
+  <channel site="epgshare01.online" site_id="AE1#Albarlemania.al.Mauritania.TV.ae" lang="ar" xmltv_id="AlbarlemaniaalMauritaniaTV.ae@SD">Albarlemania al Mauritania TV</channel>
+  <channel site="epgshare01.online" site_id="AE1#Algérie.3.HD.ae" lang="ar" xmltv_id="Algrie3HD.ae@SD">Algérie 3 HD</channel>
+  <channel site="epgshare01.online" site_id="AE1#Echorouk.News.ae" lang="ar" xmltv_id="EchoroukNews.ae@SD">Echorouk News</channel>
+  <channel site="epgshare01.online" site_id="AE1#Ennahar.TV.ae" lang="ar" xmltv_id="EnnaharTV.ae@SD">Ennahar TV</channel>
+  <channel site="epgshare01.online" site_id="AE1#Bilad.ae" lang="ar" xmltv_id="Bilad.ae@SD">Bilad</channel>
+  <channel site="epgshare01.online" site_id="AE1#El.Hayat.TV.ae" lang="ar" xmltv_id="ElHayatTV.ae@SD">El Hayat TV</channel>
+  <channel site="epgshare01.online" site_id="AE1#Al.24.News.ae" lang="ar" xmltv_id="Al24News.ae@SD">Al 24 News</channel>
+  <channel site="epgshare01.online" site_id="AE1#Halab.Today.TV.ae" lang="ar" xmltv_id="HalabTodayTV.ae@SD">Halab Today TV</channel>
+  <channel site="epgshare01.online" site_id="AE1#Yemen.Today.TV.ae" lang="ar" xmltv_id="YemenTodayTV.ae@SD">Yemen Today TV</channel>
+  <channel site="epgshare01.online" site_id="AE1#Al.Saeedah.ae" lang="ar" xmltv_id="AlSaeedah.ae@SD">Al Saeedah</channel>
+  <channel site="epgshare01.online" site_id="AE1#Almasirah.TV.ae" lang="ar" xmltv_id="AlmasirahTV.ae@SD">Almasirah TV</channel>
+  <channel site="epgshare01.online" site_id="AE1#Almasirah.TV.Mubasher.ae" lang="ar" xmltv_id="AlmasirahTVMubasher.ae@SD">Almasirah TV Mubasher</channel>
+  <channel site="epgshare01.online" site_id="AE1#Suhail.TV.ae" lang="ar" xmltv_id="SuhailTV.ae@SD">Suhail TV</channel>
+  <channel site="epgshare01.online" site_id="AE1#Al.Sahat.TV.ae" lang="ar" xmltv_id="AlSahatTV.ae@SD">Al Sahat TV</channel>
+  <channel site="epgshare01.online" site_id="AE1#Anewz.ae" lang="ar" xmltv_id="Anewz.ae@SD">Anewz</channel>
+  <channel site="epgshare01.online" site_id="AE1#TRT.Arabiya.ae" lang="ar" xmltv_id="TRTArabiya.ae@SD">TRT Arabiya</channel>
+  <channel site="epgshare01.online" site_id="AE1#Al.Qahera.News.ae" lang="ar" xmltv_id="AlQaheraNews.ae@SD">Al Qahera News</channel>
+  <channel site="epgshare01.online" site_id="AE1#Al.Baghdadia.Now.ae" lang="ar" xmltv_id="AlBaghdadiaNow.ae@SD">Al Baghdadia Now</channel>
+  <channel site="epgshare01.online" site_id="AE1#Alghadeer.TV.ae" lang="ar" xmltv_id="AlghadeerTV.ae@SD">Alghadeer TV</channel>
+  <channel site="epgshare01.online" site_id="AE1#Al.Sharq.TV.ae" lang="ar" xmltv_id="AlSharqTV.ae@SD">Al Sharq TV</channel>
+  <channel site="epgshare01.online" site_id="AE1#I.News.HD.ae" lang="ar" xmltv_id="INewsHD.ae@SD">I News HD</channel>
+  <channel site="epgshare01.online" site_id="AE1#Kirkuk.TV.ae" lang="ar" xmltv_id="KirkukTV.ae@SD">Kirkuk TV</channel>
+  <channel site="epgshare01.online" site_id="AE1#Afaq.TV.ae" lang="ar" xmltv_id="AfaqTV.ae@SD">Afaq TV</channel>
+  <channel site="epgshare01.online" site_id="AE1#Al.Anbar.ae" lang="ar" xmltv_id="AlAnbar.ae@SD">Al Anbar</channel>
+  <channel site="epgshare01.online" site_id="AE1#Al.Fallujah.TV.ae" lang="ar" xmltv_id="AlFallujahTV.ae@SD">Al Fallujah TV</channel>
+  <channel site="epgshare01.online" site_id="AE1#Al.Hiwar.TV.HD.ae" lang="ar" xmltv_id="AlHiwarTVHD.ae@SD">Al Hiwar TV HD</channel>
+  <channel site="epgshare01.online" site_id="AE1#AlHadath.Alyoum.ae" lang="ar" xmltv_id="AlHadathAlyoum.ae@SD">AlHadath Alyoum</channel>
+  <channel site="epgshare01.online" site_id="AE1#Iraq.Future.TV.ae" lang="ar" xmltv_id="IraqFutureTV.ae@SD">Iraq Future TV</channel>
+  <channel site="epgshare01.online" site_id="AE1#Libya.Al.Ahrar.HD.ae" lang="ar" xmltv_id="LibyaAlAhrarHD.ae@SD">Libya Al Ahrar HD</channel>
+  <channel site="epgshare01.online" site_id="AE1#Al.Jamahiriya.TV.ae" lang="ar" xmltv_id="AlJamahiriyaTV.ae@SD">Al Jamahiriya TV</channel>
+  <channel site="epgshare01.online" site_id="AE1#Libya.Alhadath.HD.ae" lang="ar" xmltv_id="LibyaAlhadathHD.ae@SD">Libya Alhadath HD</channel>
+  <channel site="epgshare01.online" site_id="AE1#Libya.Alrasmia.Channel.ae" lang="ar" xmltv_id="LibyaAlrasmiaChannel.ae@SD">Libya Alrasmia Channel</channel>
+  <channel site="epgshare01.online" site_id="AE1#Libya.Al.Hedaya.ae" lang="ar" xmltv_id="LibyaAlHedaya.ae@SD">Libya Al Hedaya</channel>
+  <channel site="epgshare01.online" site_id="AE1#LuaLua.TV.HD.ae" lang="ar" xmltv_id="LuaLuaTVHD.ae@SD">LuaLua TV HD</channel>
+  <channel site="epgshare01.online" site_id="AE1#Mekameleen.ae" lang="ar" xmltv_id="Mekameleen.ae@SD">Mekameleen</channel>
+  <channel site="epgshare01.online" site_id="AE1#Misr.Al.Zeraeey.ae" lang="ar" xmltv_id="MisrAlZeraeey.ae@SD">Misr Al Zeraeey</channel>
+  <channel site="epgshare01.online" site_id="AE1#Palestine.HD.ae" lang="ar" xmltv_id="PalestineHD.ae@SD">Palestine HD</channel>
+  <channel site="epgshare01.online" site_id="AE1#Palestine.Today.ae" lang="ar" xmltv_id="PalestineToday.ae@SD">Palestine Today</channel>
+  <channel site="epgshare01.online" site_id="AE1#Palestine.News.ae" lang="ar" xmltv_id="PalestineNews.ae@SD">Palestine News</channel>
+  <channel site="epgshare01.online" site_id="AE1#Channel.8.ae" lang="ar" xmltv_id="Channel8.ae@SD">Channel 8</channel>
+  <channel site="epgshare01.online" site_id="AE1#NRT.HD.ae" lang="ar" xmltv_id="NRTHD.ae@SD">NRT HD</channel>
+  <channel site="epgshare01.online" site_id="AE1#Payam.TV.ae" lang="ar" xmltv_id="PayamTV.ae@SD">Payam TV</channel>
+  <channel site="epgshare01.online" site_id="AE1#Rojava.TV.HD.ae" lang="ar" xmltv_id="RojavaTVHD.ae@SD">Rojava TV HD</channel>
+  <channel site="epgshare01.online" site_id="AE1#Al.Jazeera.English.HD.ae" lang="ar" xmltv_id="AlJazeeraEnglishHD.ae@SD">Al Jazeera English HD</channel>
+  <channel site="epgshare01.online" site_id="AE1#TRT.World.ae" lang="ar" xmltv_id="TRTWorld.ae@SD">TRT World</channel>
+  <channel site="epgshare01.online" site_id="AE1#Press.TV.HD.ae" lang="ar" xmltv_id="PressTVHD.ae@SD">Press TV HD</channel>
+  <channel site="epgshare01.online" site_id="AE1#Karameesh.ae" lang="ar" xmltv_id="Karameesh.ae@SD">Karameesh</channel>
+  <channel site="epgshare01.online" site_id="AE1#Toyor.Aljanah.TV.ae" lang="ar" xmltv_id="ToyorAljanahTV.ae@SD">Toyor Aljanah TV</channel>
+  <channel site="epgshare01.online" site_id="AE1#HodHod.TV.ae" lang="ar" xmltv_id="HodHodTV.ae@SD">HodHod TV</channel>
+  <channel site="epgshare01.online" site_id="AE1#Koogi.TV.ae" lang="ar" xmltv_id="KoogiTV.ae@SD">Koogi TV</channel>
+  <channel site="epgshare01.online" site_id="AE1#Shehab.TV.HD.ae" lang="ar" xmltv_id="ShehabTVHD.ae@SD">Shehab TV HD</channel>
+  <channel site="epgshare01.online" site_id="AE1#Sat-7.Kids.ae" lang="ar" xmltv_id="Sat7Kids.ae@SD">Sat-7 Kids</channel>
+  <channel site="epgshare01.online" site_id="AE1#Cookies.TV.ae" lang="ar" xmltv_id="CookiesTV.ae@SD">Cookies TV</channel>
+  <channel site="epgshare01.online" site_id="AE1#Zarok.TV.ae" lang="ar" xmltv_id="ZarokTV.ae@SD">Zarok TV</channel>
+  <channel site="epgshare01.online" site_id="AE1#El.Moled.ae" lang="ar" xmltv_id="ElMoled.ae@SD">El Moled</channel>
+  <channel site="epgshare01.online" site_id="AE1#Falastini.TV.ae" lang="ar" xmltv_id="FalastiniTV.ae@SD">Falastini TV</channel>
+  <channel site="epgshare01.online" site_id="AE1#Med.Muzîk.ae" lang="ar" xmltv_id="MedMuzk.ae@SD">Med Muzîk</channel>
+  <channel site="epgshare01.online" site_id="AE1#Al.Quds.Today.TV.ae" lang="ar" xmltv_id="AlQudsTodayTV.ae@SD">Al Quds Today TV</channel>
+  <channel site="epgshare01.online" site_id="AE1#Huda.TV.ae" lang="ar" xmltv_id="HudaTV.ae@SD">Huda TV</channel>
+  <channel site="epgshare01.online" site_id="AE1#Algérie.5.ae" lang="ar" xmltv_id="Algrie5.ae@SD">Algérie 5</channel>
+  <channel site="epgshare01.online" site_id="AE1#Al.Najaf.Al.Ashraf.TV.ae" lang="ar" xmltv_id="AlNajafAlAshrafTV.ae@SD">Al Najaf Al Ashraf TV</channel>
+  <channel site="epgshare01.online" site_id="AE1#Daewa.TV.ae" lang="ar" xmltv_id="DaewaTV.ae@SD">Daewa TV</channel>
+  <channel site="epgshare01.online" site_id="AE1#Haq.TV.ae" lang="ar" xmltv_id="HaqTV.ae@SD">Haq TV</channel>
+  <channel site="epgshare01.online" site_id="AE1#Al.Ahvaz.TV.ae" lang="ar" xmltv_id="AlAhvazTV.ae@SD">Al Ahvaz TV</channel>
+  <channel site="epgshare01.online" site_id="AE1#Als3yda.Madeeh.ae" lang="ar" xmltv_id="Als3ydaMadeeh.ae@SD">Als3yda Madeeh</channel>
+  <channel site="epgshare01.online" site_id="AE1#Libya.Ifta.TV.ae" lang="ar" xmltv_id="LibyaIftaTV.ae@SD">Libya Ifta TV</channel>
+  <channel site="epgshare01.online" site_id="AE1#Al.Nas.ae" lang="ar" xmltv_id="AlNas.ae@SD">Al Nas</channel>
+  <channel site="epgshare01.online" site_id="AE1#Madrasetna.1.ae" lang="ar" xmltv_id="Madrasetna1.ae@SD">Madrasetna 1</channel>
+  <channel site="epgshare01.online" site_id="AE1#Madrasetna.2.ae" lang="ar" xmltv_id="Madrasetna2.ae@SD">Madrasetna 2</channel>
+  <channel site="epgshare01.online" site_id="AE1#Madrasetna.3.ae" lang="ar" xmltv_id="Madrasetna3.ae@SD">Madrasetna 3</channel>
+  <channel site="epgshare01.online" site_id="AE1#Al.Madeeh.ae" lang="ar" xmltv_id="AlMadeeh.ae@SD">Al Madeeh</channel>
+  <channel site="epgshare01.online" site_id="AE1#Al.Nada.TV.ae" lang="ar" xmltv_id="AlNadaTV.ae@SD">Al Nada TV</channel>
+  <channel site="epgshare01.online" site_id="AE1#Misr.Quran.Kareem.ae" lang="ar" xmltv_id="MisrQuranKareem.ae@SD">Misr Quran Kareem</channel>
+  <channel site="epgshare01.online" site_id="AE1#Aden.Almustakillah.HD.ae" lang="ar" xmltv_id="AdenAlmustakillahHD.ae@SD">Aden Almustakillah HD</channel>
+  <channel site="epgshare01.online" site_id="AE1#Alfath.TV.ae" lang="ar" xmltv_id="AlfathTV.ae@SD">Alfath TV</channel>
+  <channel site="epgshare01.online" site_id="AE1#Alistiqama.TV.ae" lang="ar" xmltv_id="AlistiqamaTV.ae@SD">Alistiqama TV</channel>
+  <channel site="epgshare01.online" site_id="AE1#Al.Nahar.Noor.ae" lang="ar" xmltv_id="AlNaharNoor.ae@SD">Al Nahar Noor</channel>
+  <channel site="epgshare01.online" site_id="AE1#Shamalia.TV.ae" lang="ar" xmltv_id="ShamaliaTV.ae@SD">Shamalia TV</channel>
+  <channel site="epgshare01.online" site_id="AE1#Thaqalayn.TV.ae" lang="ar" xmltv_id="ThaqalaynTV.ae@SD">Thaqalayn TV</channel>
+  <channel site="epgshare01.online" site_id="AE1#Zad.TV.ae" lang="ar" xmltv_id="ZadTV.ae@SD">Zad TV</channel>
+  <channel site="epgshare01.online" site_id="AE1#Bangawaz.TV.ae" lang="ar" xmltv_id="BangawazTV.ae@SD">Bangawaz TV</channel>
+  <channel site="epgshare01.online" site_id="AE1#Al.Anwar.TV.ae" lang="ar" xmltv_id="AlAnwarTV.ae@SD">Al Anwar TV</channel>
+  <channel site="epgshare01.online" site_id="AE1#Imam.Ali.Shrine.TV.ae" lang="ar" xmltv_id="ImamAliShrineTV.ae@SD">Imam Ali Shrine TV</channel>
+  <channel site="epgshare01.online" site_id="AE1#Al.Salam.TV.ae" lang="ar" xmltv_id="AlSalamTV.ae@SD">Al Salam TV</channel>
+  <channel site="epgshare01.online" site_id="AE1#MarjaeyatTV.2.HD.ae" lang="ar" xmltv_id="MarjaeyatTV2HD.ae@SD">MarjaeyatTV 2 HD</channel>
+  <channel site="epgshare01.online" site_id="AE1#Asil.TV.ae" lang="ar" xmltv_id="AsilTV.ae@SD">Asil TV</channel>
+  <channel site="epgshare01.online" site_id="AE1#Al.Qamar.TV.ae" lang="ar" xmltv_id="AlQamarTV.ae@SD">Al Qamar TV</channel>
+  <channel site="epgshare01.online" site_id="AE1#Imam.Hussein.TV.2.ae" lang="ar" xmltv_id="ImamHusseinTV2.ae@SD">Imam Hussein TV 2</channel>
+  <channel site="epgshare01.online" site_id="AE1#Al.Aqila.TV.ae" lang="ar" xmltv_id="AlAqilaTV.ae@SD">Al Aqila TV</channel>
+  <channel site="epgshare01.online" site_id="AE1#Ahadu.TV.ae" lang="ar" xmltv_id="AhaduTV.ae@SD">Ahadu TV</channel>
+  <channel site="epgshare01.online" site_id="AE1#Al.Mahdi.TV.ae" lang="ar" xmltv_id="AlMahdiTV.ae@SD">Al Mahdi TV</channel>
+  <channel site="epgshare01.online" site_id="AE1#Alshaaer.TV.ae" lang="ar" xmltv_id="AlshaaerTV.ae@SD">Alshaaer TV</channel>
+  <channel site="epgshare01.online" site_id="AE1#Dua.Channel.ae" lang="ar" xmltv_id="DuaChannel.ae@SD">Dua Channel</channel>
+  <channel site="epgshare01.online" site_id="AE1#Saout.Alaqila.ae" lang="ar" xmltv_id="SaoutAlaqila.ae@SD">Saout Alaqila</channel>
+  <channel site="epgshare01.online" site_id="AE1#CTV.ae" lang="ar" xmltv_id="CTV.ae@SD">CTV</channel>
+  <channel site="epgshare01.online" site_id="AE1#Aghapy.TV.ae" lang="ar" xmltv_id="AghapyTV.ae@SD">Aghapy TV</channel>
+  <channel site="epgshare01.online" site_id="AE1#KTO.ae" lang="ar" xmltv_id="KTO.ae@SD">KTO</channel>
+  <channel site="epgshare01.online" site_id="AE1#Al.Kalema.ae" lang="ar" xmltv_id="AlKalema.ae@SD">Al Kalema</channel>
+  <channel site="epgshare01.online" site_id="AE1#Nour.Koddass.ae" lang="ar" xmltv_id="NourKoddass.ae@SD">Nour Koddass</channel>
+  <channel site="epgshare01.online" site_id="AE1#Nour.Mariam.TV.ae" lang="ar" xmltv_id="NourMariamTV.ae@SD">Nour Mariam TV</channel>
+  <channel site="epgshare01.online" site_id="AE1#Al.Hayat.ae" lang="ar" xmltv_id="AlHayat.ae@SD">Al Hayat</channel>
+  <channel site="epgshare01.online" site_id="AE1#Al.Horreya.TV.ae" lang="ar" xmltv_id="AlHorreyaTV.ae@SD">Al Horreya TV</channel>
+  <channel site="epgshare01.online" site_id="AE1#Alkarma.TV.Middle.East.1.ae" lang="ar" xmltv_id="AlkarmaTVMiddleEast1.ae@SD">Alkarma TV Middle East 1</channel>
+  <channel site="epgshare01.online" site_id="AE1#Alkarma.Praise.ae" lang="ar" xmltv_id="AlkarmaPraise.ae@SD">Alkarma Praise</channel>
+  <channel site="epgshare01.online" site_id="AE1#Al.Karma.NewGen.ae" lang="ar" xmltv_id="AlKarmaNewGen.ae@SD">Al Karma NewGen</channel>
+  <channel site="epgshare01.online" site_id="AE1#Almagd.TV.ae" lang="ar" xmltv_id="AlmagdTV.ae@SD">Almagd TV</channel>
+  <channel site="epgshare01.online" site_id="AE1#C.Sat.ae" lang="ar" xmltv_id="CSat.ae@SD">C Sat</channel>
+  <channel site="epgshare01.online" site_id="AE1#Logos.TV.ae" lang="ar" xmltv_id="LogosTV.ae@SD">Logos TV</channel>
+  <channel site="epgshare01.online" site_id="AE1#SBN.ae" lang="ar" xmltv_id="SBN.ae@SD">SBN</channel>
+  <channel site="epgshare01.online" site_id="AE1#Suboro.TV.ae" lang="ar" xmltv_id="SuboroTV.ae@SD">Suboro TV</channel>
+  <channel site="epgshare01.online" site_id="AE1#The.Kingdom.Sat.ae" lang="ar" xmltv_id="TheKingdomSat.ae@SD">The Kingdom Sat</channel>
+  <channel site="epgshare01.online" site_id="AE1#Misr.AlBalad.ae" lang="ar" xmltv_id="MisrAlBalad.ae@SD">Misr AlBalad</channel>
+  <channel site="epgshare01.online" site_id="AE1#Home.TV.ae" lang="ar" xmltv_id="HomeTV.ae@SD">Home TV</channel>
+  <channel site="epgshare01.online" site_id="AE1#West.Elbalad.Zaman.ae" lang="ar" xmltv_id="WestElbaladZaman.ae@SD">West Elbalad Zaman</channel>
+  <channel site="epgshare01.online" site_id="AE1#Ajman.TV.HD.ae" lang="ar" xmltv_id="AjmanTVHD.ae@SD">Ajman TV HD</channel>
+  <channel site="epgshare01.online" site_id="AE1#Sharqiya.from.Kalba.HD.ae" lang="ar" xmltv_id="SharqiyafromKalbaHD.ae@SD">Sharqiya from Kalba HD</channel>
+  <channel site="epgshare01.online" site_id="AE1#Bahia.TV.ae" lang="ar" xmltv_id="BahiaTV.ae@SD">Bahia TV</channel>
+  <channel site="epgshare01.online" site_id="AE1#Al.Haqeqa.Al.Dawliah.(Fact.Int'l).ae" lang="ar" xmltv_id="AlHaqeqaAlDawliahFactIntl.ae@SD">Al Haqeqa Al Dawliah (Fact Int'l)</channel>
+  <channel site="epgshare01.online" site_id="AE1#Al.Iman.TV.ae" lang="ar" xmltv_id="AlImanTV.ae@SD">Al Iman TV</channel>
+  <channel site="epgshare01.online" site_id="AE1#Awdeh.HD.ae" lang="ar" xmltv_id="AwdehHD.ae@SD">Awdeh HD</channel>
+  <channel site="epgshare01.online" site_id="AE1#Hebron.Sat.ae" lang="ar" xmltv_id="HebronSat.ae@SD">Hebron Sat</channel>
+  <channel site="epgshare01.online" site_id="AE1#Musawa.HD.ae" lang="ar" xmltv_id="MusawaHD.ae@SD">Musawa HD</channel>
+  <channel site="epgshare01.online" site_id="AE1#Syria.TV.HD.ae" lang="ar" xmltv_id="SyriaTVHD.ae@SD">Syria TV HD</channel>
+  <channel site="epgshare01.online" site_id="AE1#Syria.One.TV.ae" lang="ar" xmltv_id="SyriaOneTV.ae@SD">Syria One TV</channel>
+  <channel site="epgshare01.online" site_id="AE1#Khartoum.TV.ae" lang="ar" xmltv_id="KhartoumTV.ae@SD">Khartoum TV</channel>
+  <channel site="epgshare01.online" site_id="AE1#Alzrga.ae" lang="ar" xmltv_id="Alzrga.ae@SD">Alzrga</channel>
+  <channel site="epgshare01.online" site_id="AE1#Tayba.TV.ae" lang="ar" xmltv_id="TaybaTV.ae@SD">Tayba TV</channel>
+  <channel site="epgshare01.online" site_id="AE1#Al.Kawthar.TV.ae" lang="ar" xmltv_id="AlKawtharTV.ae@SD">Al Kawthar TV</channel>
+  <channel site="epgshare01.online" site_id="AE1#Al.Maaref.TV.ae" lang="ar" xmltv_id="AlMaarefTV.ae@SD">Al Maaref TV</channel>
+  <channel site="epgshare01.online" site_id="AE1#Al.Dawla.TV.ae" lang="ar" xmltv_id="AlDawlaTV.ae@SD">Al Dawla TV</channel>
+  <channel site="epgshare01.online" site_id="AE1#Al.Naeem.TV.ae" lang="ar" xmltv_id="AlNaeemTV.ae@SD">Al Naeem TV</channel>
+  <channel site="epgshare01.online" site_id="AE1#UTV.Iraq.ae" lang="ar" xmltv_id="UTVIraq.ae@SD">UTV Iraq</channel>
+  <channel site="epgshare01.online" site_id="AE1#Baghdad.TV.ae" lang="ar" xmltv_id="BaghdadTV.ae@SD">Baghdad TV</channel>
+  <channel site="epgshare01.online" site_id="AE1#Ava.TV.ae" lang="ar" xmltv_id="AvaTV.ae@SD">Ava TV</channel>
+  <channel site="epgshare01.online" site_id="AE1#Al.Eshraq.TV.ae" lang="ar" xmltv_id="AlEshraqTV.ae@SD">Al Eshraq TV</channel>
+  <channel site="epgshare01.online" site_id="AE1#Altaleaa.TV.ae" lang="ar" xmltv_id="AltaleaaTV.ae@SD">Altaleaa TV</channel>
+  <channel site="epgshare01.online" site_id="AE1#Adala.TV.HD.ae" lang="ar" xmltv_id="AdalaTVHD.ae@SD">Adala TV HD</channel>
+  <channel site="epgshare01.online" site_id="AE1#Al.Hawyah.ae" lang="ar" xmltv_id="AlHawyah.ae@SD">Al Hawyah</channel>
+  <channel site="epgshare01.online" site_id="AE1#Al.Ittihad.TV.ae" lang="ar" xmltv_id="AlIttihadTV.ae@SD">Al Ittihad TV</channel>
+  <channel site="epgshare01.online" site_id="AE1#MTA.3.ae" lang="ar" xmltv_id="MTA3.ae@SD">MTA 3</channel>
+  <channel site="epgshare01.online" site_id="AE1#Al.Qanat.9.ae" lang="ar" xmltv_id="AlQanat9.ae@SD">Al Qanat 9</channel>
+  <channel site="epgshare01.online" site_id="AE1#Al.Sahraa.TV.ae" lang="ar" xmltv_id="AlSahraaTV.ae@SD">Al Sahraa TV</channel>
+  <channel site="epgshare01.online" site_id="AE1#Al.Tanasuh.TV.ae" lang="ar" xmltv_id="AlTanasuhTV.ae@SD">Al Tanasuh TV</channel>
+  <channel site="epgshare01.online" site_id="AE1#Al.Waqie.ae" lang="ar" xmltv_id="AlWaqie.ae@SD">Al Waqie</channel>
+  <channel site="epgshare01.online" site_id="AE1#Al.Wousta.TV.HD.ae" lang="ar" xmltv_id="AlWoustaTVHD.ae@SD">Al Wousta TV HD</channel>
+  <channel site="epgshare01.online" site_id="AE1#Alahad.TV.HD.ae" lang="ar" xmltv_id="AlahadTVHD.ae@SD">Alahad TV HD</channel>
+  <channel site="epgshare01.online" site_id="AE1#Alerth.Alnabawi.ae" lang="ar" xmltv_id="AlerthAlnabawi.ae@SD">Alerth Alnabawi</channel>
+  <channel site="epgshare01.online" site_id="AE1#Allahdhah.TV.ae" lang="ar" xmltv_id="AllahdhahTV.ae@SD">Allahdhah TV</channel>
+  <channel site="epgshare01.online" site_id="AE1#Almustakillah.TV.ae" lang="ar" xmltv_id="AlmustakillahTV.ae@SD">Almustakillah TV</channel>
+  <channel site="epgshare01.online" site_id="AE1#Azhari.TV.ae" lang="ar" xmltv_id="AzhariTV.ae@SD">Azhari TV</channel>
+  <channel site="epgshare01.online" site_id="AE1#Bin.Othaimeen.ae" lang="ar" xmltv_id="BinOthaimeen.ae@SD">Bin Othaimeen</channel>
+  <channel site="epgshare01.online" site_id="AE1#Libya.Future.TV.HD.ae" lang="ar" xmltv_id="LibyaFutureTVHD.ae@SD">Libya Future TV HD</channel>
+  <channel site="epgshare01.online" site_id="AE1#Nabaa.TV.ae" lang="ar" xmltv_id="NabaaTV.ae@SD">Nabaa TV</channel>
+  <channel site="epgshare01.online" site_id="AE1#Oyoun.Al.Watan.TV.ae" lang="ar" xmltv_id="OyounAlWatanTV.ae@SD">Oyoun Al Watan TV</channel>
+  <channel site="epgshare01.online" site_id="AE1#Watan.TV.ae" lang="ar" xmltv_id="WatanTV.ae@SD">Watan TV</channel>
+  <channel site="epgshare01.online" site_id="AE1#Sat.tv.ae" lang="ar" xmltv_id="Sattv.ae@SD">Sat.tv</channel>
+  <channel site="epgshare01.online" site_id="AE1#Dubai.ae" lang="ar" xmltv_id="Dubai.ae@SD">Dubai</channel>
+  <channel site="epgshare01.online" site_id="AE1#Sama.Dubai.ae" lang="ar" xmltv_id="SamaDubai.ae@SD">Sama Dubai</channel>
+  <channel site="epgshare01.online" site_id="AE1#Noor.DubaiTV.ae" lang="ar" xmltv_id="NoorDubaiTV.ae@SD">Noor DubaiTV</channel>
+  <channel site="epgshare01.online" site_id="AE1#One.Tv.ae" lang="ar" xmltv_id="OneTv.ae@SD">One Tv</channel>
+  <channel site="epgshare01.online" site_id="AE1#Dubai.Zaman.ae" lang="ar" xmltv_id="DubaiZaman.ae@SD">Dubai Zaman</channel>
+</channels>

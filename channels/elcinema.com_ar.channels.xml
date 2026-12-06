@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<channels>
+  <channel site="elcinema.com" site_id="1101" lang="ar" xmltv_id="ERTU1.eg@SD">قناة مصر الأولى</channel>
+  <channel site="elcinema.com" site_id="1119" lang="ar" xmltv_id="AlMasriyah.eg@SD">المصرية</channel>
+  <channel site="elcinema.com" site_id="1134" lang="ar" xmltv_id="OnDrama.eg@SD">أون دراما</channel>
+  <channel site="elcinema.com" site_id="1137" lang="ar" xmltv_id="AlhayatTV.eg@SD">الحياة</channel>
+  <channel site="elcinema.com" site_id="1145" lang="ar" xmltv_id="ElMehwarChannel.eg@SD">المحور</channel>
+  <channel site="elcinema.com" site_id="1148" lang="ar" xmltv_id="RotanaCinemaEgypt.eg@SD">روتانا سينما مصر</channel>
+  <channel site="elcinema.com" site_id="1156" lang="ar" xmltv_id="NileDrama.eg@SD">نايل دراما</channel>
+  <channel site="elcinema.com" site_id="1159" lang="ar" xmltv_id="NileLife.eg@SD">نايل لايف</channel>
+  <channel site="elcinema.com" site_id="1174" lang="ar" xmltv_id="AlKaheraWalNas.eg@SD">القاهرة والناس</channel>
+  <channel site="elcinema.com" site_id="1176" lang="ar" xmltv_id="Cima.eg@SD">سيما</channel>
+  <channel site="elcinema.com" site_id="1193" lang="ar" xmltv_id="AlNahar.eg@SD">النهار</channel>
+  <channel site="elcinema.com" site_id="1198" lang="ar" xmltv_id="CBC.eg@SD">سي بي سي</channel>
+  <channel site="elcinema.com" site_id="1199" lang="ar" xmltv_id="CBCDrama.eg@SD">سي بي سي دراما</channel>
+  <channel site="elcinema.com" site_id="1203" lang="ar" xmltv_id="OnE.eg@SD">أون إي</channel>
+  <channel site="elcinema.com" site_id="1204" lang="ar" xmltv_id="iFilmArabic.ir@SD">آي فيلم</channel>
+  <channel site="elcinema.com" site_id="1217" lang="ar" xmltv_id="RotanaClassic.sa@SD">روتانا كلاسيك</channel>
+  <channel site="elcinema.com" site_id="1223" lang="ar" xmltv_id="AlNaharDrama.eg@SD">النهار دراما</channel>
+  <channel site="elcinema.com" site_id="1226" lang="ar" xmltv_id="SadaElbalad.eg@SD">صدى البلد</channel>
+  <channel site="elcinema.com" site_id="1227" lang="ar" xmltv_id="SadaElbaladDrama.eg@SD">صدى البلد دراما</channel>
+  <channel site="elcinema.com" site_id="1252" lang="ar" xmltv_id="AlKaheraWalNas2.eg@SD">القاهرة والناس 2</channel>
+  <channel site="elcinema.com" site_id="1260" lang="ar" xmltv_id="CBCSofra.eg@SD">سي بي سي سفرة</channel>
+  <channel site="elcinema.com" site_id="1279" lang="ar" xmltv_id="SadaElbalad2.eg@SD">صدى البلد 2</channel>
+  <channel site="elcinema.com" site_id="1280" lang="ar" xmltv_id="TeN.eg@SD">تن</channel>
+  <channel site="elcinema.com" site_id="1289" lang="ar" xmltv_id="RotanaCinemaKSA.sa@SD">روتانا سينما</channel>
+  <channel site="elcinema.com" site_id="1290" lang="ar" xmltv_id="DMC.eg@SD">دي إم سي</channel>
+  <channel site="elcinema.com" site_id="1292" lang="ar" xmltv_id="DMCDrama.eg@SD">دي إم سي دراما</channel>
+  <channel site="elcinema.com" site_id="1336" lang="ar" xmltv_id="MasperoZaman.eg@SD">ماسبيرو زمان</channel>
+  <channel site="elcinema.com" site_id="1339" lang="ar" xmltv_id="AlSaeedah.eg@SD">السعيدة</channel>
+  <channel site="elcinema.com" site_id="1371" lang="ar" xmltv_id="MixBelAraby.eg@SD">ميكس بالعربي</channel>
+</channels>
