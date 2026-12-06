@@ -261,6 +261,13 @@
 <display-name>Bein News 4k</display-name>
 <display-name>Bein News</display-name>
 </channel>
+<channel id="ZamalekTV.ae@SD">
+<display-name>Zamalek Sport</display-name>
+</channel>
+<channel id="AlMajdHolyQuran.ae@SD">
+<display-name>Al Majd Quran - المجد للقران الكريم</display-name>
+<display-name>AR | ALMAJD Quraan</display-name>
+</channel>
 <channel id="OSNtvOne.ae@SD">
 <display-name>OSN ONE 4k</display-name>
 </channel>
@@ -455,6 +462,17 @@
 <channel id="AlHadath.sa@SD">
 <display-name>AL ARABIYA ALHADATH</display-name>
 </channel>
+<channel id="OmanTV.om@SD">
+<display-name>OM | OMAN TV GENERAL</display-name>
+</channel>
+<channel id="AlQuranAlKareemTV.sa@SD">
+<display-name>SAUDI Quran - القرآن الكريم</display-name>
+<display-name>KSA | Saudi ch for Quran</display-name>
+<display-name>AR | SAUDI QURAN FHD</display-name>
+</channel>
+<channel id="BBCArabic.uk@SD">
+<display-name>DS: BBC WORLD NEWS</display-name>
+</channel>
 <channel id="AlArabiyaBusiness.ae@SD">
 <display-name>ALARABIYA BUSINESS HD</display-name>
 <display-name>ALARABIYA BUSINESS FHD</display-name>
@@ -515,6 +533,29 @@
 </channel>
 <channel id="Wanasah.ae@SD">
 <display-name>SOM: WANASAH FHD</display-name>
+</channel>
+<channel id="AlSaudiya.sa@SD">
+<display-name>KSA | Saudi 1 TV 4K</display-name>
+</channel>
+<channel id="AlSaudiyaAlaan.sa@SD">
+<display-name>AR: SAUDI ALAAN 4K</display-name>
+</channel>
+<channel id="AsharqNews.sa@SD">
+<display-name>Asharq NEWS</display-name>
+<display-name>ASHARQ BLOOMBERG FHD</display-name>
+</channel>
+<channel id="AlEkhbariya.sa@SD">
+<display-name>KSA News ( Al Ekhbaria )</display-name>
+</channel>
+<channel id="ThikrayatTV.sa@SD">
+<display-name>Thikrayat - ذكريات</display-name>
+</channel>
+<channel id="Tarab.sa@SD">
+<display-name>|AR| Tarab</display-name>
+</channel>
+<channel id="AlSunnahAlNabawiyahTV.sa@SD">
+<display-name>SAUDI Sunnah - السنة النبوية</display-name>
+<display-name>KSA | Saudi Ch for Sunnah</display-name>
 </channel>
 <channel id="Baraem.qa@SD">
 <display-name>BARAEM HD</display-name>
@@ -769,6 +810,15 @@
 <display-name>Bein Sport 1 (Y) SD</display-name>
 <display-name>Bein Sport 1 (A) SD</display-name>
 </channel>
+<channel id="beINMovies1Premiere.qa@SD">
+<display-name>BEIN MOVIES PREMIERE</display-name>
+</channel>
+<channel id="beINMovies4Family.qa@SD">
+<display-name>BEIN MOVIES FAMILY</display-name>
+</channel>
+<channel id="JeemTV.qa@SD">
+<display-name>BEIN JEEM</display-name>
+</channel>
 <channel id="AlMasriyah.eg@SD">
 <display-name>EGY | AL MASRYIA HD</display-name>
 </channel>
@@ -846,5 +896,16 @@
 </channel>
 <channel id="HadhramautTV.ye@SD">
 <display-name>AR: HADRAMOUT</display-name>
+</channel>
+<channel id="AlIraqia.iq@SD">
+<display-name>AR: IRAQIA ENTERTAIMENT HD</display-name>
+<display-name>AR: IRAQIA ENTERTAIMENT 4K</display-name>
+</channel>
+<channel id="NessmaElJadida.tn@SD">
+<display-name>NESSMA EJDIDA</display-name>
+</channel>
+<channel id="AlAoula.ma@MiddleEast">
+<display-name>|AR.MAR| AL Aoula Inter HD</display-name>
+<display-name>|AR.MAR| Al Aoula Inter hevc</display-name>
 </channel>
 </tv>
