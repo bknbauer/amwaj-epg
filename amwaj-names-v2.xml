@@ -958,6 +958,17 @@
 <display-name>OSN Showcase Classics SD</display-name>
 </channel>
 <channel id="MBCMasr.eg@SD-ar">
+<display-name>EGY | MBC Masr</display-name>
+<display-name>EGY | MBC Masr 1</display-name>
+<display-name>AR: MBC Masr</display-name>
+<display-name>AR: MBC Masr 1</display-name>
+<display-name>AR: MBC Masr 1 HD</display-name>
+<display-name>AR: MBC Masr 1 4K</display-name>
+<display-name>MBC Masr 1 FHD</display-name>
+<display-name>MBC Masr 1 SD</display-name>
+<display-name>MBC Masr SD</display-name>
+<display-name>MBC Masr HD 1</display-name>
+<display-name>MBC Masr 1 HD+</display-name>
 <display-name>MBC Masr</display-name>
 <display-name>MBC Masr 1</display-name>
 <display-name>MBC Masr HD</display-name>
@@ -967,12 +978,24 @@
 <display-name>MBC Masr FHD</display-name>
 </channel>
 <channel id="MBCMasr2.eg@SD-ar">
+<display-name>EGY | MBC Masr 2</display-name>
+<display-name>AR: MBC Masr 2</display-name>
+<display-name>AR: MBC Masr 2 HD</display-name>
+<display-name>AR: MBC Masr 2 4K</display-name>
+<display-name>MBC Masr 2 SD</display-name>
+<display-name>MBC Masr2</display-name>
+<display-name>MBC Masr2 HD</display-name>
 <display-name>MBC Masr 2</display-name>
 <display-name>MBC Masr 2 HD</display-name>
 <display-name>MBC Masr 2 4K</display-name>
 <display-name>MBC Masr 2 FHD</display-name>
 </channel>
 <channel id="MBCDrama.ae@SD-ar">
+<display-name>AR: MBC Drama</display-name>
+<display-name>AR: MBC Drama HD</display-name>
+<display-name>AR: MBC Drama 4K</display-name>
+<display-name>MBC Drama SD</display-name>
+<display-name>EGY | MBC Drama</display-name>
 <display-name>MBC Drama</display-name>
 <display-name>MBC DRAMA  4K</display-name>
 <display-name>MBC Drama 4K</display-name>
