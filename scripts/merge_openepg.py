@@ -45,3 +45,28 @@ def main():
         open(fn, "w", encoding="utf-8").write(s[:i] + "".join(blocks) + s[i:])
 
 main()
+
+# --- Arabic copies of a few MBC channels from our own shahid.mbc.net-ar.xml, put into elcinema-egypt-ar.xml
+# (the app loads the English shahid guide only; the user wants MBC Masr and MBC Drama with Arabic titles). Ids get an "-ar" suffix.
+def copy_arabic_mbc():
+    src, dst = "shahid.mbc.net-ar.xml", "elcinema-egypt-ar.xml"
+    ids = ["MBCMasr.eg@SD", "MBCMasr2.eg@SD", "MBCDrama.ae@SD"]
+    try:
+        s = open(src, encoding="utf-8").read(); d = open(dst, encoding="utf-8").read()
+    except FileNotFoundError:
+        print("shahid-ar or elcinema-egypt-ar missing, skipped"); return
+    out = ""
+    for i in ids:
+        m = re.search(r'<channel id="%s">.*?</channel>' % re.escape(i), s, re.S)
+        progs = re.findall(r'<programme [^>]*channel="%s".*?</programme>' % re.escape(i), s, re.S)
+        if not m or len(progs) < 20:
+            print(i, "not enough programmes in", src, "- not copied"); continue
+        new = i + "-ar"
+        out += m.group(0).replace('id="%s"' % i, 'id="%s"' % new, 1) + "\n"
+        out += "\n".join(p.replace('channel="%s"' % i, 'channel="%s"' % new, 1) for p in progs) + "\n"
+        print(new, len(progs), "programmes ->", dst)
+    j = d.rfind("</tv>")
+    if out and j >= 0:
+        open(dst, "w", encoding="utf-8").write(d[:j] + out + d[j:])
+
+copy_arabic_mbc()

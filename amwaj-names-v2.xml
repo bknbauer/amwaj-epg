@@ -12,10 +12,6 @@
 <display-name>MBC  4</display-name>
 <display-name>MBC 4  4K</display-name>
 </channel>
-<channel id="MBCDrama.ae@SD">
-<display-name>MBC Drama</display-name>
-<display-name>MBC DRAMA  4K</display-name>
-</channel>
 <channel id="MBCAction.ae@SD">
 <display-name>MBC Action</display-name>
 <display-name>MBC Action 4K</display-name>
@@ -42,10 +38,6 @@
 </channel>
 <channel id="NileCinema.ae@SD">
 <display-name>EGY | NILE CINEMA</display-name>
-</channel>
-<channel id="MBCMasr2HD.ae@SD">
-<display-name>MBC Masr 2 4K</display-name>
-<display-name>MBC Masr 2</display-name>
 </channel>
 <channel id="KSAsports1.ae@SD">
 <display-name>AR | KSA SPORTS 1 ʰᵉᵛᶜ</display-name>
@@ -171,10 +163,6 @@
 </channel>
 <channel id="OnEHD.ae@SD">
 <display-name>EGY | ON E</display-name>
-</channel>
-<channel id="MBCMasrHD.ae@SD">
-<display-name>MBC Masr 1 4K</display-name>
-<display-name>MBC Masr 1 HD</display-name>
 </channel>
 <channel id="RotanaKhalijia.ae@SD">
 <display-name>ROTANA KHALIJEYA 4K</display-name>
@@ -961,5 +949,27 @@
 <display-name>OSN Showcase Classics FHD</display-name>
 <display-name>OSN Showcase Classics HD</display-name>
 <display-name>OSN Showcase Classics SD</display-name>
+</channel>
+<channel id="MBCMasr.eg@SD-ar">
+<display-name>MBC Masr</display-name>
+<display-name>MBC Masr 1</display-name>
+<display-name>MBC Masr HD</display-name>
+<display-name>MBC Masr 1 HD</display-name>
+<display-name>MBC Masr 1 4K</display-name>
+<display-name>MBC Masr 4K</display-name>
+<display-name>MBC Masr FHD</display-name>
+</channel>
+<channel id="MBCMasr2.eg@SD-ar">
+<display-name>MBC Masr 2</display-name>
+<display-name>MBC Masr 2 HD</display-name>
+<display-name>MBC Masr 2 4K</display-name>
+<display-name>MBC Masr 2 FHD</display-name>
+</channel>
+<channel id="MBCDrama.ae@SD-ar">
+<display-name>MBC Drama</display-name>
+<display-name>MBC DRAMA  4K</display-name>
+<display-name>MBC Drama 4K</display-name>
+<display-name>MBC Drama HD</display-name>
+<display-name>MBC Drama FHD</display-name>
 </channel>
 </tv>
