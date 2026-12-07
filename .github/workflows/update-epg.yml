@@ -73,7 +73,7 @@ jobs:
           npm run grab --- --channels=sites/epgshare01.online/epgshare01.online_AE1_rotana-sports.channels.xml --output=../rotana-sports.xml --days=5 --maxConnections=1
           npm run grab --- --channels=sites/epgshare01.online/epgshare01.online_AE1_arabic-tv.channels.xml --output=../arabic-tv.xml --days=5 --maxConnections=1
 
-      - name: Add channels the grabbers lack (Open-EPG Saudi guide: MBC Variety, TCM, Rotana Aflam+, OSN Showcase Classics)
+      - name: Add channels the grabbers lack (Open-EPG Saudi guide)
         run: python3 scripts/merge_openepg.py
 
       - name: Stats
