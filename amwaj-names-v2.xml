@@ -919,4 +919,47 @@
 <display-name>|AR.MAR| AL Aoula Inter HD</display-name>
 <display-name>|AR.MAR| Al Aoula Inter hevc</display-name>
 </channel>
+<channel id="TCMEn.sa">
+<display-name>BEIN TCM</display-name>
+<display-name>BEIN TCM 4K</display-name>
+<display-name>BEIN TCM FHD</display-name>
+<display-name>BEIN TCM HD</display-name>
+<display-name>BEIN TCM SD</display-name>
+<display-name>TCM</display-name>
+<display-name>TCM 4K</display-name>
+<display-name>TCM FHD</display-name>
+<display-name>TCM HD</display-name>
+<display-name>TCM SD</display-name>
+<display-name>AR: BEIN TCM</display-name>
+<display-name>AR: BEIN TCM 4K</display-name>
+<display-name>AR: BEIN TCM FHD</display-name>
+</channel>
+<channel id="MBCVARIETYEn.sa">
+<display-name>MBC Variety</display-name>
+<display-name>MBC Variety 4K</display-name>
+<display-name>MBC Variety FHD</display-name>
+<display-name>MBC Variety HD</display-name>
+<display-name>MBC Variety SD</display-name>
+</channel>
+<channel id="RotanaAflamPlusAr.sa">
+<display-name>Rotana Aflam +</display-name>
+<display-name>Rotana Aflam+</display-name>
+<display-name>Rotana Aflam Plus</display-name>
+<display-name>Rotana Aflam + HD</display-name>
+<display-name>Rotana Aflam + FHD</display-name>
+<display-name>Rotana Aflam + 4K</display-name>
+<display-name>روتانا أفلام +</display-name>
+</channel>
+<channel id="OSNtvShowcaseClassicsEn.sa">
+<display-name>OSN Showcase Classic</display-name>
+<display-name>OSN Showcase Classic 4K</display-name>
+<display-name>OSN Showcase Classic FHD</display-name>
+<display-name>OSN Showcase Classic HD</display-name>
+<display-name>OSN Showcase Classic SD</display-name>
+<display-name>OSN Showcase Classics</display-name>
+<display-name>OSN Showcase Classics 4K</display-name>
+<display-name>OSN Showcase Classics FHD</display-name>
+<display-name>OSN Showcase Classics HD</display-name>
+<display-name>OSN Showcase Classics SD</display-name>
+</channel>
 </tv>
