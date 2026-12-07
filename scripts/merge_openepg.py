@@ -70,3 +70,22 @@ def copy_arabic_mbc():
         open(dst, "w", encoding="utf-8").write(d[:j] + out + d[j:])
 
 copy_arabic_mbc()
+
+# --- CBC (Egypt): English-titled schedule from arabic-tv.xml, copied into elcinema-other-en.xml (the app does not load arabic-tv.xml).
+def copy_cbc():
+    src, dst, i = "arabic-tv.xml", "elcinema-other-en.xml", "CBC.ae@SD"
+    try:
+        s = open(src, encoding="utf-8").read(); d = open(dst, encoding="utf-8").read()
+    except FileNotFoundError:
+        print("arabic-tv or elcinema-other-en missing, CBC skipped"); return
+    m = re.search(r'<channel id="%s">.*?</channel>' % re.escape(i), s, re.S)
+    progs = re.findall(r'<programme [^>]*channel="%s".*?</programme>' % re.escape(i), s, re.S)
+    if not m or len(progs) < 20:
+        print("CBC: not enough programmes, skipped"); return
+    new = "CBC.eg@SD-en"
+    out = m.group(0).replace('id="%s"' % i, 'id="%s"' % new, 1) + "\n" + "\n".join(p.replace('channel="%s"' % i, 'channel="%s"' % new, 1) for p in progs) + "\n"
+    j = d.rfind("</tv>")
+    if j >= 0:
+        open(dst, "w", encoding="utf-8").write(d[:j] + out + d[j:]); print(new, len(progs), "programmes ->", dst)
+
+copy_cbc()

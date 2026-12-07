@@ -827,8 +827,15 @@
 <channel id="AlNahar.eg@SD">
 <display-name>EGY | AL NAHAR ONE</display-name>
 </channel>
-<channel id="CBC.eg@SD">
+<channel id="CBC.eg@SD-en">
 <display-name>EGY | CBC</display-name>
+<display-name>CBC</display-name>
+<display-name>CBC HD</display-name>
+<display-name>CBC FHD</display-name>
+<display-name>CBC 4K</display-name>
+<display-name>CBC SD</display-name>
+<display-name>AR: CBC</display-name>
+<display-name>AR: CBC HD</display-name>
 </channel>
 <channel id="CBCDrama.eg@SD">
 <display-name>EGY | CBC Drama</display-name>
