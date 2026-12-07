@@ -256,12 +256,15 @@
 <display-name>Al Majd Quran - المجد للقران الكريم</display-name>
 <display-name>AR | ALMAJD Quraan</display-name>
 </channel>
-<channel id="OSNtvOne.ae@SD">
+<channel id="DubaiOneEn.sa">
 <display-name>OSN ONE 4k</display-name>
 <display-name>OSN ONE</display-name>
 <display-name>OSN ONE FHD</display-name>
 <display-name>OSN ONE HD</display-name>
 <display-name>OSN ONE SD</display-name>
+<display-name>Dubai One</display-name>
+<display-name>Dubai One HD</display-name>
+<display-name>DUBAI ONE</display-name>
 </channel>
 <channel id="OSNtvCrime.ae@SD">
 <display-name>OSN Crime 4k</display-name>

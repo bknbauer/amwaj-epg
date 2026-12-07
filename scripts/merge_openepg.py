@@ -10,6 +10,7 @@ SRC = "https://www.open-epg.com/files/saudiarabia.xml"
 WANT = {
     "MBCVARIETYEn.sa": ("elcinema-other-en.xml", "MBC Variety"),
     "TCMEn.sa": ("elcinema-other-en.xml", "TCM"),
+    "DubaiOneEn.sa": ("elcinema-other-en.xml", "Dubai One EN Open-EPG"),
     "RotanaAflamPlusAr.sa": ("elcinema-egypt-ar.xml", "روتانا أفلام بلس"),
     "OSNtvShowcaseClassicsEn.sa": ("osn.com.xml", "OSNtv Showcase Classics"),
 }
