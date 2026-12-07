@@ -12,6 +12,7 @@ In Amwaj: **Settings → Guide & Ratings → EPG URL (XMLTV) → Add EPG URL**, 
 | Wider Arabic TV list | English; Egyptian channels in Arabic | 343 | `arabic-tv.xml` | epgshare01 (AE1) |
 | OSN | English | 80 (65 with data) | `osn.com.xml` | osn.com |
 | MBC | English | 71 | `shahid.mbc.net.xml` | shahid.mbc.net |
+| MBC | Arabic | 71 | `shahid.mbc.net-ar.xml` | shahid.mbc.net (language=ar, same channel ids as the English guide) |
 | Egyptian channels + Arabic movie channels | Arabic | 29 (11 with data) | `elcinema-egypt-ar.xml` | elcinema.com |
 | Other elcinema channels | English | 65 (35 with data) | `elcinema-other-en.xml` | elcinema.com |
 | beIN Entertainment | English | 71 | `bein.com.xml` | bein.com |

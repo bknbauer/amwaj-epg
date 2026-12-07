@@ -48,6 +48,7 @@ jobs:
           cp channels/bein.com_en.channels.xml epg-tool/sites/bein.com/bein.com_en.channels.xml
           cp channels/osn.com_en.channels.xml epg-tool/sites/osn.com/amwaj.channels.xml
           cp channels/shahid.mbc.net_en.channels.xml epg-tool/sites/shahid.mbc.net/amwaj.channels.xml
+          cp channels/shahid.mbc.net_ar.channels.xml epg-tool/sites/shahid.mbc.net/amwaj_ar.channels.xml
           cp channels/elcinema.com_ar.channels.xml epg-tool/sites/elcinema.com/amwaj_ar.channels.xml
           cp channels/elcinema.com_en.channels.xml epg-tool/sites/elcinema.com/amwaj_en.channels.xml
           cp channels/epgshare01.online_AE1_rotana-sports.channels.xml epg-tool/sites/epgshare01.online/
@@ -59,6 +60,7 @@ jobs:
           # OSN throttles parallel requests, keep maxConnections low
           npm run grab --- --channels=sites/osn.com/amwaj.channels.xml --output=../osn.com.xml --days=5 --maxConnections=2
           npm run grab --- --channels=sites/shahid.mbc.net/amwaj.channels.xml --output=../shahid.mbc.net.xml --days=5 --maxConnections=5
+          npm run grab --- --channels=sites/shahid.mbc.net/amwaj_ar.channels.xml --output=../shahid.mbc.net-ar.xml --days=5 --maxConnections=5
           npm run grab --- --channels=sites/elcinema.com/amwaj_ar.channels.xml --output=../elcinema-egypt-ar.xml --days=5 --maxConnections=5
           npm run grab --- --channels=sites/elcinema.com/amwaj_en.channels.xml --output=../elcinema-other-en.xml --days=5 --maxConnections=5
           npm run grab --- --channels=sites/bein.com/bein.com_en.channels.xml --output=../bein.com.xml --days=5 --maxConnections=5
@@ -73,7 +75,7 @@ jobs:
 
       - name: Stats
         run: |
-          for f in osn.com.xml shahid.mbc.net.xml elcinema-egypt-ar.xml elcinema-other-en.xml bein.com.xml rotana-sports.xml arabic-tv.xml; do
+          for f in osn.com.xml shahid.mbc.net.xml shahid.mbc.net-ar.xml elcinema-egypt-ar.xml elcinema-other-en.xml bein.com.xml rotana-sports.xml arabic-tv.xml; do
             if [ -f "$f" ]; then echo "$f: $(wc -c < $f) bytes, channels: $(grep -c '<channel ' $f || true), programmes: $(grep -c '<programme ' $f || true)"; else echo "$f: missing"; fi
           done
 
@@ -81,7 +83,7 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add osn.com.xml shahid.mbc.net.xml elcinema-egypt-ar.xml elcinema-other-en.xml bein.com.xml rotana-sports.xml arabic-tv.xml
+          git add osn.com.xml shahid.mbc.net.xml shahid.mbc.net-ar.xml elcinema-egypt-ar.xml elcinema-other-en.xml bein.com.xml rotana-sports.xml arabic-tv.xml
           if git diff --staged --quiet; then
             echo "No changes to commit"
           else
