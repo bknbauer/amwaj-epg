@@ -270,6 +270,10 @@
 </channel>
 <channel id="OSNtvOne.ae@SD">
 <display-name>OSN ONE 4k</display-name>
+<display-name>OSN ONE</display-name>
+<display-name>OSN ONE FHD</display-name>
+<display-name>OSN ONE HD</display-name>
+<display-name>OSN ONE SD</display-name>
 </channel>
 <channel id="OSNtvCrime.ae@SD">
 <display-name>OSN Crime 4k</display-name>
@@ -373,9 +377,6 @@
 <channel id="MCMTop.fr@SD">
 <display-name>PT: MCM TOP</display-name>
 </channel>
-<channel id="OSNComedy.ae@SD">
-<display-name>OSN Comedy 4k</display-name>
-</channel>
 <channel id="OSNMezze.ae@SD">
 <display-name>OSN Mezze FHD</display-name>
 </channel>
@@ -453,8 +454,11 @@
 <display-name>OSN eCLUTCH Arabic 4K</display-name>
 </channel>
 <channel id="MoonbugKids.uk@SD">
-<display-name>OSN Moonbug Kids</display-name>
-<display-name>OSN Moonbug Kids FHD</display-name>
+<display-name>OSN Comedy 4k</display-name>
+<display-name>OSN Comedy</display-name>
+<display-name>OSN Comedy FHD</display-name>
+<display-name>OSN Comedy HD</display-name>
+<display-name>OSN Comedy SD</display-name>
 </channel>
 <channel id="RTArabic.ru@SD">
 <display-name>RT Arabi</display-name>
@@ -574,6 +578,13 @@
 </channel>
 <channel id="BEINStarAction.qa@SD">
 <display-name>Star Action</display-name>
+<display-name>BEIN Star Action</display-name>
+<display-name>BEIN STAR ACTION 4K</display-name>
+<display-name>BEIN STAR ACTION FHD</display-name>
+<display-name>BEIN STAR ACTION HD</display-name>
+<display-name>AR: BEIN STAR ACTION</display-name>
+<display-name>AR: BEIN STAR ACTION 4K</display-name>
+<display-name>AR: BEIN STAR ACTION FHD</display-name>
 </channel>
 <channel id="beINGourmet.qa@SD">
 <display-name>BEIN Gourmet</display-name>
