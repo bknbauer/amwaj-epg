@@ -1,0 +1,87 @@
+{
+ "v": 1,
+ "teams": [
+  [
+   "al ahly",
+   "al ahly sc",
+   "الاهلي",
+   "الأهلي",
+   "الاهلي المصري",
+   "الأهلي المصري"
+  ],
+  [
+   "zamalek",
+   "الزمالك"
+  ],
+  [
+   "pyramids",
+   "بيراميدز"
+  ],
+  [
+   "al ittihad",
+   "الاتحاد"
+  ],
+  [
+   "al ahli saudi",
+   "al ahli",
+   "الاهلي السعودي",
+   "الأهلي السعودي"
+  ]
+ ],
+ "competitions": [
+  {
+   "match": "(?i)premier league|الدوري الانجليزي|eng\\.1",
+   "channels": [
+    "(?i)(bein|be\\s?in|بي\\s?ان|بى\\s?ان|بي\\s?إن|بي\\s?أن).*(sport|سبورت)",
+    "(?i)((starz\\s*play|starzplay|ستارز\\s*بلاي).*(sport|سبورت)|(sport|سبورت).*(starz\\s*play|starzplay))",
+    "(?i)(stc\\s*(tv\\s*)?sports?|stc\\s*play\\s*sports?|اس\\s*تي\\s*سي\\s*سبورت)"
+   ],
+   "exclude": [
+    "(?i)news|xtra|junior|gourmet|movies|series|drama|tcm|star action|jeem|اخبار|أخبار"
+   ]
+  },
+  {
+   "match": "(?i)champions league|دوري ابطال|دوري أبطال|uefa\\.champions",
+   "channels": [
+    "(?i)(bein|be\\s?in|بي\\s?ان|بى\\s?ان|بي\\s?إن|بي\\s?أن).*(sport|سبورت)",
+    "(?i)((starz\\s*play|starzplay|ستارز\\s*بلاي).*(sport|سبورت)|(sport|سبورت).*(starz\\s*play|starzplay))",
+    "(?i)(\\bad\\s*sports?\\b|abu\\s*dhabi\\s*sports?|ابوظبي\\s*الرياضية|أبوظبي\\s*الرياضية|ابو\\s*ظبي\\s*الرياضية)"
+   ],
+   "exclude": [
+    "(?i)news|xtra|junior|gourmet|movies|series|drama|tcm|star action|jeem|اخبار|أخبار"
+   ]
+  },
+  {
+   "match": "(?i)la ?liga|esp\\.1",
+   "channels": [
+    "(?i)(bein|be\\s?in|بي\\s?ان|بى\\s?ان|بي\\s?إن|بي\\s?أن).*(sport|سبورت)",
+    "(?i)((starz\\s*play|starzplay|ستارز\\s*بلاي).*(sport|سبورت)|(sport|سبورت).*(starz\\s*play|starzplay))"
+   ],
+   "exclude": [
+    "(?i)news|xtra|junior|gourmet|movies|series|drama|tcm|star action|jeem|اخبار|أخبار"
+   ]
+  },
+  {
+   "match": "(?i)saudi|roshn|ksa\\.1|الدوري السعودي|روشن",
+   "channels": [
+    "(?i)(ksa\\s*sports?|السعودية\\s*الرياضية|الرياضية\\s*السعودية)",
+    "(?i)(thamaniya|thamanyah|thmanyah|thamaneya|8\\s*sports?|ثمانية)",
+    "(?i)(stc\\s*(tv\\s*)?sports?|stc\\s*play\\s*sports?|اس\\s*تي\\s*سي\\s*سبورت)",
+    "(?i)(\\bad\\s*sports?\\b|abu\\s*dhabi\\s*sports?|ابوظبي\\s*الرياضية|أبوظبي\\s*الرياضية|ابو\\s*ظبي\\s*الرياضية)"
+   ],
+   "exclude": [
+    "(?i)news|xtra|junior|gourmet|movies|series|drama|tcm|star action|jeem|اخبار|أخبار"
+   ]
+  },
+  {
+   "match": "(?i)egypt|egyptian|الدوري المصري|egy\\.1",
+   "channels": [
+    "(?i)((?<![a-z])on\\s*time\\s*sports?|(?<![a-z])ontime\\s*sports?|(?<![a-z])on\\s*sports?|اون\\s*تايم\\s*سبورت|أون\\s*تايم\\s*سبورت|اون\\s*سبورت)",
+    "(?i)(bein|be\\s?in|بي\\s?ان|بى\\s?ان|بي\\s?إن|بي\\s?أن).*(sport|سبورت)"
+   ],
+   "exclude": [
+    "(?i)news|xtra|junior|gourmet|movies|series|drama|tcm|star action|jeem|اخبار|أخبار"
+   ]
+  }
+ ]
+}
