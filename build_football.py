@@ -94,6 +94,32 @@ try:
             matches[('egy.1',m['id'])]=m; n+=1
     notes.append(f'Sofascore Egypt fresh: {n}')
 except Exception as e: notes.append(f'Sofascore Egypt: {e}')
+
+# Egypt scores: TheSportsDB eventsday/past/next (free key caps each call, so combine all three).
+try:
+    n=0; seen=set()
+    urls=[f'https://www.thesportsdb.com/api/v1/json/123/eventsday.php?d={(now+datetime.timedelta(days=d)).strftime("%Y-%m-%d")}&l=4829' for d in range(-3,4)]
+    urls+=['https://www.thesportsdb.com/api/v1/json/123/eventspastleague.php?id=4829','https://www.thesportsdb.com/api/v1/json/123/eventsnextleague.php?id=4829']
+    for u in urls:
+        try: data=get(u)
+        except Exception: continue
+        for ev in data.get('events') or []:
+            if ev.get('idEvent') in seen: continue
+            seen.add(ev.get('idEvent'))
+            kick=ts((ev.get('strTimestamp') or '').replace(' ','T')+'Z' if ev.get('strTimestamp') else '')
+            hn,an=ev.get('strHomeTeam',''),ev.get('strAwayTeam','')
+            if not kick or not hn: continue
+            hs,as_=ev.get('intHomeScore'),ev.get('intAwayScore')
+            state='post' if hs is not None and kick<now.timestamp()*1000-7200000 else ('in' if kick<=now.timestamp()*1000<=kick+7200000 and hs is not None else 'pre')
+            for k in [k for k,v in matches.items() if v['leagueId']=='egy.1' and abs(v['kickoff']-kick)<7200000 and v['home'].lower()[:5]==hn.lower()[:5]]:
+                del matches[k]
+            m={'id':'tsdb'+str(ev.get('idEvent','')),'leagueId':'egy.1','league':LEAGUES['egy.1'],'home':hn,'away':an,
+               'homeScore':'' if hs is None else str(hs),'awayScore':'' if as_ is None else str(as_),'state':state,
+               'status':ev.get('strStatus') or '','kickoff':kick,'venue':ev.get('strVenue') or '','homeId':'','awayId':'',
+               'homeLogo':ev.get('strHomeTeamBadge') or '','awayLogo':ev.get('strAwayTeamBadge') or '','broadcasts':'','source':'tsdb'}
+            matches[('egy.1',m['id'])]=m; n+=1
+    notes.append(f'TheSportsDB Egypt scores: {n}')
+except Exception as e: notes.append(f'TheSportsDB Egypt scores: {e}')
 # Stale-state correction: a match still marked upcoming hours after kickoff is finished.
 for m in matches.values():
     if m['state']=='pre' and m['kickoff'] < now.timestamp()*1000-3*3600000:
