@@ -40,7 +40,7 @@ for d in range(-3,11):
         matches[(lg,m['id'])]=m; n+=1
     notes.append(f'ESPN {day}: {n}')
 # Egypt league + cup: FotMob via Nuvio shared data (ESPN has no Egypt slug; TheSportsDB free key returns only 15 season events)
-for lid,lg in [('519','egy.1'),('9941','egy.cup')]:
+for lid,lg in [('519','egy.1'),('9941','egy.cup'),('151','tur.cup')]:  # FotMob primary where ESPN has no slug
     try:
         data=get(f'https://raw.githubusercontent.com/zoga2o3-ops/nuvioone-sports-data/data/sportsdb/{lid}.json')
         n=0
@@ -58,6 +58,7 @@ for lid,lg in [('519','egy.1'),('9941','egy.cup')]:
             matches[(lg,m['id'])]=m; n+=1
         notes.append(f'FotMob {LEAGUES[lg]}: {n}')
     except Exception as e: notes.append(f'FotMob {LEAGUES[lg]}: {e}')
+notes.append('Source per league: ESPN all-competitions (mapped by league id) for every league it serves; FotMob for Egypt league/cup + Turkish Cup (no ESPN slug); no complete free source yet for Egypt Super Cup / CAF Super Cup / Arab Cup')
 out=sorted(matches.values(),key=lambda x:x['kickoff'])
 doc={'v':1,'generatedAt':int(now.timestamp()*1000),'count':len(out),'notes':notes,'matches':out}
 json.dump(doc,open(sys.argv[1] if len(sys.argv)>1 else 'football.json','w'),ensure_ascii=False,separators=(',',':'))
