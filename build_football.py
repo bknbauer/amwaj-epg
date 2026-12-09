@@ -58,6 +58,46 @@ for lid,lg in [('519','egy.1'),('9941','egy.cup'),('151','tur.cup')]:  # FotMob 
             matches[(lg,m['id'])]=m; n+=1
         notes.append(f'FotMob {LEAGUES[lg]}: {n}')
     except Exception as e: notes.append(f'FotMob {LEAGUES[lg]}: {e}')
+
+# Egypt fresh results: Sofascore scheduled-events (FotMob shared file can lag days on results).
+# Runs on GitHub; if Sofascore blocks it, the stale-state correction below still applies.
+try:
+    import urllib.request as _u
+    n=0
+    for d in range(-3,4):
+        day=(now+datetime.timedelta(days=d)).strftime('%Y-%m-%d')
+        data=None
+        for host in ['api.sofascore.com','api.sofascore.app']:
+            try:
+                req=_u.Request(f'https://{host}/api/v1/sport/football/scheduled-events/{day}',headers={'User-Agent':'Mozilla/5.0 (Linux; Android 11; TV) AppleWebKit/537.36 Chrome/120 Safari/537.36','Referer':'https://www.sofascore.com/','Origin':'https://www.sofascore.com'})
+                with _u.urlopen(req,timeout=20) as r: data=json.load(r)
+                break
+            except Exception: data=None
+        if not data: continue
+        for ev in data.get('events') or []:
+            tour=ev.get('tournament') or {}; ut=tour.get('uniqueTournament') or {}
+            cat=(tour.get('category') or {}).get('name','')
+            if not (cat=='Egypt' and 'premier league' in (ut.get('name') or '').lower()): continue
+            hn=(ev.get('homeTeam') or {}).get('name',''); an=(ev.get('awayTeam') or {}).get('name','')
+            kick=int(ev.get('startTimestamp',0))*1000
+            if not hn or not kick: continue
+            st=(ev.get('status') or {}).get('type','notstarted')
+            state='post' if st=='finished' else ('in' if st=='inprogress' else 'pre')
+            hs=(ev.get('homeScore') or {}).get('current'); as_=(ev.get('awayScore') or {}).get('current')
+            # override the FotMob copy of the same fixture
+            for k in [k for k,v in matches.items() if v['leagueId']=='egy.1' and abs(v['kickoff']-kick)<7200000 and v['home'].lower()[:5]==hn.lower()[:5]]:
+                del matches[k]
+            m={'id':'sofa'+str(ev.get('id','')),'leagueId':'egy.1','league':LEAGUES['egy.1'],'home':hn,'away':an,
+               'homeScore':'' if hs is None else str(hs),'awayScore':'' if as_ is None else str(as_),'state':state,
+               'status':(ev.get('status') or {}).get('description',''),'kickoff':kick,'venue':'','homeId':'','awayId':'',
+               'homeLogo':'','awayLogo':'','broadcasts':'','source':'sofa'}
+            matches[('egy.1',m['id'])]=m; n+=1
+    notes.append(f'Sofascore Egypt fresh: {n}')
+except Exception as e: notes.append(f'Sofascore Egypt: {e}')
+# Stale-state correction: a match still marked upcoming hours after kickoff is finished.
+for m in matches.values():
+    if m['state']=='pre' and m['kickoff'] < now.timestamp()*1000-3*3600000:
+        m['state']='post'; m['status']='FT'
 notes.append('Source per league: ESPN all-competitions (mapped by league id) for every league it serves; FotMob for Egypt league/cup + Turkish Cup (no ESPN slug); no complete free source yet for Egypt Super Cup / CAF Super Cup / Arab Cup')
 out=sorted(matches.values(),key=lambda x:x['kickoff'])
 doc={'v':1,'generatedAt':int(now.timestamp()*1000),'count':len(out),'notes':notes,'matches':out}
